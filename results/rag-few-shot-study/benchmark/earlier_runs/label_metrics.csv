@@ -1,0 +1,320 @@
+﻿run,field,subset,label,support,predicted,precision,recall,f1
+RAG + few-shot + rules,Policy_scope,all,Framework,25,24,1.0,0.96,0.9795918367346939
+RAG + few-shot + rules,Policy_scope,all,Instrument,6,7,0.8571428571428571,1.0,0.923076923076923
+RAG + few-shot + rules,Value_chain_focus,all,Cross-cutting,24,24,0.875,0.875,0.875
+RAG + few-shot + rules,Value_chain_focus,all,Demand,3,1,1.0,0.3333333333333333,0.5
+RAG + few-shot + rules,Value_chain_focus,all,Supply,4,6,0.16666666666666666,0.25,0.2
+RAG + few-shot + rules,Instrument_broad,all,Economic instrument,2,5,0.4,1.0,0.5714285714285715
+RAG + few-shot + rules,Instrument_broad,all,Information instrument,3,0,0.0,0.0,0.0
+RAG + few-shot + rules,Instrument_broad,all,Other,7,4,1.0,0.5714285714285714,0.7272727272727273
+RAG + few-shot + rules,Instrument_broad,all,Regulatory instrument,19,22,0.8181818181818182,0.9473684210526315,0.8780487804878049
+RAG + few-shot + rules,Target_type,all,(none),12,10,1.0,0.8333333333333334,0.9090909090909091
+RAG + few-shot + rules,Target_type,all,CDR,1,4,0.25,1.0,0.4
+RAG + few-shot + rules,Target_type,all,Emissions,18,17,1.0,0.9444444444444444,0.9714285714285714
+RAG + few-shot + rules,Target_binding,all,(none),12,10,1.0,0.8333333333333334,0.9090909090909091
+RAG + few-shot + rules,Target_binding,all,No,19,2,1.0,0.10526315789473684,0.1904761904761905
+RAG + few-shot + rules,Target_binding,all,Yes,0,19,0.0,0.0,0.0
+RAG + few-shot + rules,compliance_market_type,all,(none),29,30,0.9666666666666667,1.0,0.983050847457627
+RAG + few-shot + rules,compliance_market_type,all,limited_share,2,0,0.0,0.0,0.0
+RAG + few-shot + rules,compliance_market_type,all,voluntary,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Broad_method,all,Conventional CDR,12,21,0.5714285714285714,1.0,0.7272727272727273
+RAG + few-shot + rules,Broad_method,all,Enabling infrastructure,2,5,0.4,1.0,0.5714285714285715
+RAG + few-shot + rules,Broad_method,all,Multiple,16,5,1.0,0.3125,0.47619047619047616
+RAG + few-shot + rules,Broad_method,all,Novel CDR,3,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,"Afforestation, reforestation, forest management",18,19,0.7894736842105263,0.8333333333333334,0.8108108108108109
+RAG + few-shot + rules,Specific_method,all,Afforestation/reforestation,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Agroforestry,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Alkalinity enhancement of water bodies,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Bioenergy with carbon capture and storage (BECCS),3,3,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Biomass carbon removal and storage (BiCRS),0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Biomass sinking,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Carbon capture and storage (CCS),0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,"Carbon capture, use and storage (CCUS)",0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,CO₂ geological storage,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+RAG + few-shot + rules,Specific_method,all,CO₂ transport,0,2,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Direct air capture with geological storage (DACCS),3,3,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Direct air capture with storage (DACS),0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Direct ocean carbon capture and storage,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Enhanced mineralization,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Enhanced weathering,2,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Marine (Ocean-based) CDR,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Multiple,10,4,0.75,0.3,0.4285714285714285
+RAG + few-shot + rules,Specific_method,all,Ocean fertilisation,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Peatland and coastal wetland restoration,4,10,0.4,1.0,0.5714285714285715
+RAG + few-shot + rules,Specific_method,all,Soil carbon sequestration,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Specific_method,all,Soil carbon sequestration in croplands & grasslands,11,8,0.5,0.36363636363636365,0.4210526315789474
+RAG + few-shot + rules,Instrument_type,all,compliance_market_integration,2,1,1.0,0.5,0.6666666666666666
+RAG + few-shot + rules,Instrument_type,all,crediting_mechanism,0,2,0.0,0.0,0.0
+RAG + few-shot + rules,Instrument_type,all,mrv_standard,4,1,1.0,0.25,0.4
+RAG + few-shot + rules,Instrument_type,all,operating_subsidy,0,2,0.0,0.0,0.0
+RAG + few-shot + rules,Instrument_type,all,Other,7,5,0.8,0.5714285714285714,0.6666666666666666
+RAG + few-shot + rules,Instrument_type,all,public_procurement,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Instrument_type,all,rd_d_funding,1,2,0.5,1.0,0.6666666666666666
+RAG + few-shot + rules,Instrument_type,all,regulatory_safeguard,2,1,1.0,0.5,0.6666666666666666
+RAG + few-shot + rules,Instrument_type,all,target,19,20,0.9,0.9473684210526315,0.9230769230769231
+RAG + few-shot + rules,Years_amended,all,2012,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2014,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2017,1,0,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2018,0,1,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2021,1,1,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2023,2,1,0.0,0.0,0.0
+RAG + few-shot + rules,Years_amended,all,2025,2,1,1.0,0.5,0.6666666666666666
+RAG + few-shot,Policy_scope,all,Framework,25,24,1.0,0.96,0.9795918367346939
+RAG + few-shot,Policy_scope,all,Instrument,6,7,0.8571428571428571,1.0,0.923076923076923
+RAG + few-shot,Value_chain_focus,all,Cross-cutting,24,24,0.875,0.875,0.875
+RAG + few-shot,Value_chain_focus,all,Demand,3,1,1.0,0.3333333333333333,0.5
+RAG + few-shot,Value_chain_focus,all,Supply,4,6,0.16666666666666666,0.25,0.2
+RAG + few-shot,Instrument_broad,all,Economic instrument,2,5,0.4,1.0,0.5714285714285715
+RAG + few-shot,Instrument_broad,all,Information instrument,3,0,0.0,0.0,0.0
+RAG + few-shot,Instrument_broad,all,Other,7,4,1.0,0.5714285714285714,0.7272727272727273
+RAG + few-shot,Instrument_broad,all,Regulatory instrument,19,22,0.8181818181818182,0.9473684210526315,0.8780487804878049
+RAG + few-shot,Target_type,all,(none),12,10,1.0,0.8333333333333334,0.9090909090909091
+RAG + few-shot,Target_type,all,CDR,1,5,0.2,1.0,0.33333333333333337
+RAG + few-shot,Target_type,all,Emissions,18,14,1.0,0.7777777777777778,0.8750000000000001
+RAG + few-shot,Target_type,all,emissions; cdr,0,2,0.0,0.0,0.0
+RAG + few-shot,Target_binding,all,(none),12,10,1.0,0.8333333333333334,0.9090909090909091
+RAG + few-shot,Target_binding,all,No,19,2,1.0,0.10526315789473684,0.1904761904761905
+RAG + few-shot,Target_binding,all,Yes,0,19,0.0,0.0,0.0
+RAG + few-shot,compliance_market_type,all,(none),29,30,0.9666666666666667,1.0,0.983050847457627
+RAG + few-shot,compliance_market_type,all,limited_share,2,0,0.0,0.0,0.0
+RAG + few-shot,compliance_market_type,all,voluntary,0,1,0.0,0.0,0.0
+RAG + few-shot,Broad_method,all,Conventional CDR,12,21,0.5714285714285714,1.0,0.7272727272727273
+RAG + few-shot,Broad_method,all,Enabling infrastructure,2,5,0.4,1.0,0.5714285714285715
+RAG + few-shot,Broad_method,all,Multiple,16,5,1.0,0.3125,0.47619047619047616
+RAG + few-shot,Broad_method,all,Novel CDR,3,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,"Afforestation, reforestation, forest management",18,19,0.7894736842105263,0.8333333333333334,0.8108108108108109
+RAG + few-shot,Specific_method,all,Afforestation/reforestation,0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Agroforestry,1,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Alkalinity enhancement of water bodies,1,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Bioenergy with carbon capture and storage (BECCS),3,3,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Biomass carbon removal and storage (BiCRS),0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Biomass sinking,1,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Carbon capture and storage (CCS),0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,"Carbon capture, use and storage (CCUS)",0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,CO₂ geological storage,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+RAG + few-shot,Specific_method,all,CO₂ transport,0,2,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Direct air capture with geological storage (DACCS),3,3,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Direct air capture with storage (DACS),0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Direct ocean carbon capture and storage,1,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Enhanced mineralization,0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Enhanced weathering,2,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Marine (Ocean-based) CDR,0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Multiple,10,4,0.75,0.3,0.4285714285714285
+RAG + few-shot,Specific_method,all,Ocean fertilisation,1,0,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Peatland and coastal wetland restoration,4,10,0.4,1.0,0.5714285714285715
+RAG + few-shot,Specific_method,all,Soil carbon sequestration,0,1,0.0,0.0,0.0
+RAG + few-shot,Specific_method,all,Soil carbon sequestration in croplands & grasslands,11,8,0.5,0.36363636363636365,0.4210526315789474
+RAG + few-shot,Instrument_type,all,community_safeguard,0,2,0.0,0.0,0.0
+RAG + few-shot,Instrument_type,all,compliance_market_integration,2,1,1.0,0.5,0.6666666666666666
+RAG + few-shot,Instrument_type,all,crediting_mechanism,0,2,0.0,0.0,0.0
+RAG + few-shot,Instrument_type,all,mrv_standard,4,8,0.125,0.25,0.16666666666666666
+RAG + few-shot,Instrument_type,all,operating_subsidy,0,2,0.0,0.0,0.0
+RAG + few-shot,Instrument_type,all,Other,7,6,0.8333333333333334,0.7142857142857143,0.7692307692307692
+RAG + few-shot,Instrument_type,all,public_procurement,1,0,0.0,0.0,0.0
+RAG + few-shot,Instrument_type,all,rd_d_funding,1,3,0.3333333333333333,1.0,0.5
+RAG + few-shot,Instrument_type,all,regulatory_safeguard,2,3,0.3333333333333333,0.5,0.4
+RAG + few-shot,Instrument_type,all,target,19,19,0.8947368421052632,0.8947368421052632,0.8947368421052632
+RAG + few-shot,Years_amended,all,2012,0,1,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2014,1,0,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2017,1,0,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2018,0,1,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2021,1,1,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2023,2,1,0.0,0.0,0.0
+RAG + few-shot,Years_amended,all,2025,2,1,1.0,0.5,0.6666666666666666
+saved RAG2 + rules,Policy_scope,all,Framework,25,27,0.9259259259259259,1.0,0.9615384615384615
+saved RAG2 + rules,Policy_scope,all,Instrument,6,4,1.0,0.6666666666666666,0.8
+saved RAG2 + rules,Value_chain_focus,all,Cross-cutting,24,27,0.8518518518518519,0.9583333333333334,0.9019607843137256
+saved RAG2 + rules,Value_chain_focus,all,Demand,3,1,1.0,0.3333333333333333,0.5
+saved RAG2 + rules,Value_chain_focus,all,Supply,4,3,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_broad,all,Economic instrument,2,2,0.5,0.5,0.5
+saved RAG2 + rules,Instrument_broad,all,Information instrument,3,0,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_broad,all,Other,7,10,0.7,1.0,0.8235294117647058
+saved RAG2 + rules,Instrument_broad,all,Regulatory instrument,19,19,0.9473684210526315,0.9473684210526315,0.9473684210526315
+saved RAG2 + rules,Target_type,all,(none),12,3,1.0,0.25,0.4
+saved RAG2 + rules,Target_type,all,CDR,1,7,0.14285714285714285,1.0,0.25
+saved RAG2 + rules,Target_type,all,cdr; co2 storage,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Target_type,all,CO₂ storage,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Target_type,all,Emissions,18,19,0.8947368421052632,0.9444444444444444,0.918918918918919
+saved RAG2 + rules,Target_binding,all,(none),12,0,0.0,0.0,0.0
+saved RAG2 + rules,Target_binding,all,No,19,9,0.0,0.0,0.0
+saved RAG2 + rules,Target_binding,all,Yes,0,22,0.0,0.0,0.0
+saved RAG2 + rules,compliance_market_type,all,(none),29,30,0.9666666666666667,1.0,0.983050847457627
+saved RAG2 + rules,compliance_market_type,all,fully_integrated,0,1,0.0,0.0,0.0
+saved RAG2 + rules,compliance_market_type,all,limited_share,2,0,0.0,0.0,0.0
+saved RAG2 + rules,Broad_method,all,Conventional CDR,12,4,0.75,0.25,0.375
+saved RAG2 + rules,Broad_method,all,Enabling infrastructure,2,15,0.0,0.0,0.0
+saved RAG2 + rules,Broad_method,all,Multiple,16,18,0.7777777777777778,0.875,0.823529411764706
+saved RAG2 + rules,Broad_method,all,Novel CDR,3,0,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,"Afforestation, reforestation, forest management",18,18,0.7222222222222222,0.7222222222222222,0.7222222222222222
+saved RAG2 + rules,Specific_method,all,Afforestation/Reforestation,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Agroforestry,1,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Alkalinity enhancement of water bodies,1,5,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Bio-oil storage,0,2,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Biochar soil amendment,0,4,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Bioenergy with carbon capture and storage (BECCS),3,8,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Biomass burial,0,4,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Biomass Carbon Removal and Storage (BiCRS),0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Biomass sinking,1,5,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Carbon capture and storage (CCS),0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Carbon capture use and storage (CCUS),0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,CO₂ geological storage,3,12,0.25,1.0,0.4
+saved RAG2 + rules,Specific_method,all,CO₂ transport,0,10,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Direct air capture with geological storage (DACCS),3,8,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Direct Air Capture with Storage (DACS),0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Direct ocean carbon capture and storage,1,5,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Durable wood products,0,4,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Enhanced Mineralization,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Enhanced weathering,2,3,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Marine (Ocean-Based) CDR,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Methane reductions,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,"Mineral products (e.g. CO₂-cured concrete, aggregates)",0,3,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Multiple,10,7,0.42857142857142855,0.3,0.3529411764705882
+saved RAG2 + rules,Specific_method,all,Ocean fertilisation,1,5,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Other,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Peatland and coastal wetland restoration,4,9,0.2222222222222222,0.5,0.30769230769230765
+saved RAG2 + rules,Specific_method,all,Public procurement,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,"Research, development, and innovation",0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Soil Carbon Sequestration,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Specific_method,all,Soil carbon sequestration in croplands & grasslands,11,15,0.4666666666666667,0.6363636363636364,0.5384615384615385
+saved RAG2 + rules,Instrument_type,all,capital_subsidy,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,community_safeguard,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,compliance_market_integration,2,2,1.0,1.0,1.0
+saved RAG2 + rules,Instrument_type,all,crediting_mechanism,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,mrv_standard,4,1,1.0,0.25,0.4
+saved RAG2 + rules,Instrument_type,all,operating_subsidy,0,3,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,Other,7,3,0.3333333333333333,0.14285714285714285,0.2
+saved RAG2 + rules,Instrument_type,all,public_loan,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,public_procurement,1,2,0.5,1.0,0.6666666666666666
+saved RAG2 + rules,Instrument_type,all,rd_d_funding,1,1,0.0,0.0,0.0
+saved RAG2 + rules,Instrument_type,all,regulatory_safeguard,2,1,1.0,0.5,0.6666666666666666
+saved RAG2 + rules,Instrument_type,all,target,19,26,0.7307692307692307,1.0,0.8444444444444443
+saved RAG2 + rules,Instrument_type,all,tax_incentive,0,1,0.0,0.0,0.0
+saved RAG2 + rules,Years_amended,all,2014,1,0,0.0,0.0,0.0
+saved RAG2 + rules,Years_amended,all,2017,1,0,0.0,0.0,0.0
+saved RAG2 + rules,Years_amended,all,2021,1,1,0.0,0.0,0.0
+saved RAG2 + rules,Years_amended,all,2023,2,0,0.0,0.0,0.0
+saved RAG2 + rules,Years_amended,all,2025,2,1,1.0,0.5,0.6666666666666666
+saved three-shot,Policy_scope,all,Framework,25,19,1.0,0.76,0.8636363636363636
+saved three-shot,Policy_scope,all,Instrument,6,12,0.5,1.0,0.6666666666666666
+saved three-shot,Value_chain_focus,all,Cross-cutting,24,12,1.0,0.5,0.6666666666666666
+saved three-shot,Value_chain_focus,all,Demand,3,9,0.1111111111111111,0.3333333333333333,0.16666666666666666
+saved three-shot,Value_chain_focus,all,Supply,4,10,0.4,1.0,0.5714285714285715
+saved three-shot,Instrument_broad,all,Economic instrument,2,10,0.2,1.0,0.33333333333333337
+saved three-shot,Instrument_broad,all,Information instrument,3,0,0.0,0.0,0.0
+saved three-shot,Instrument_broad,all,Other,7,0,0.0,0.0,0.0
+saved three-shot,Instrument_broad,all,Regulatory instrument,19,21,0.8095238095238095,0.8947368421052632,0.8500000000000001
+saved three-shot,Target_type,all,(none),12,11,1.0,0.9166666666666666,0.9565217391304348
+saved three-shot,Target_type,all,CDR,1,4,0.25,1.0,0.4
+saved three-shot,Target_type,all,Emissions,18,16,1.0,0.8888888888888888,0.9411764705882353
+saved three-shot,Target_binding,all,(none),12,11,1.0,0.9166666666666666,0.9565217391304348
+saved three-shot,Target_binding,all,No,19,1,1.0,0.05263157894736842,0.1
+saved three-shot,Target_binding,all,Yes,0,19,0.0,0.0,0.0
+saved three-shot,compliance_market_type,all,(none),29,30,0.9666666666666667,1.0,0.983050847457627
+saved three-shot,compliance_market_type,all,fully_integrated,0,1,0.0,0.0,0.0
+saved three-shot,compliance_market_type,all,limited_share,2,0,0.0,0.0,0.0
+saved three-shot,Broad_method,all,Conventional CDR,12,16,0.625,0.8333333333333334,0.7142857142857143
+saved three-shot,Broad_method,all,Enabling infrastructure,2,3,0.3333333333333333,0.5,0.4
+saved three-shot,Broad_method,all,Multiple,16,12,0.8333333333333334,0.625,0.7142857142857143
+saved three-shot,Broad_method,all,Novel CDR,3,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,"Afforestation, reforestation, forest management",18,15,0.8666666666666667,0.7222222222222222,0.7878787878787877
+saved three-shot,Specific_method,all,Agroforestry,1,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Alkalinity enhancement of water bodies,1,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Bioenergy with carbon capture and storage (BECCS),3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+saved three-shot,Specific_method,all,Biomass sinking,1,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,CO₂ geological storage,3,2,1.0,0.6666666666666666,0.8
+saved three-shot,Specific_method,all,Direct air capture with geological storage (DACCS),3,1,1.0,0.3333333333333333,0.5
+saved three-shot,Specific_method,all,Direct ocean carbon capture and storage,1,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Enhanced weathering,2,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Multiple,10,11,0.6363636363636364,0.7,0.6666666666666666
+saved three-shot,Specific_method,all,Ocean fertilisation,1,0,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Peatland and coastal wetland restoration,4,3,1.0,0.75,0.8571428571428571
+saved three-shot,Specific_method,all,"Research, development, and innovation",0,1,0.0,0.0,0.0
+saved three-shot,Specific_method,all,Soil carbon sequestration in croplands & grasslands,11,5,0.4,0.18181818181818182,0.25000000000000006
+saved three-shot,Instrument_type,all,compliance_market_integration,2,1,1.0,0.5,0.6666666666666666
+saved three-shot,Instrument_type,all,crediting_mechanism,0,1,0.0,0.0,0.0
+saved three-shot,Instrument_type,all,mrv_standard,4,2,0.5,0.25,0.3333333333333333
+saved three-shot,Instrument_type,all,operating_subsidy,0,6,0.0,0.0,0.0
+saved three-shot,Instrument_type,all,Other,7,1,1.0,0.14285714285714285,0.25
+saved three-shot,Instrument_type,all,public_procurement,1,0,0.0,0.0,0.0
+saved three-shot,Instrument_type,all,rd_d_funding,1,1,1.0,1.0,1.0
+saved three-shot,Instrument_type,all,regulatory_safeguard,2,2,0.5,0.5,0.5
+saved three-shot,Instrument_type,all,target,19,19,0.9473684210526315,0.9473684210526315,0.9473684210526315
+saved three-shot,Instrument_type,all,tax_incentive,0,2,0.0,0.0,0.0
+saved three-shot,Years_amended,all,2014,1,0,0.0,0.0,0.0
+saved three-shot,Years_amended,all,2017,1,0,0.0,0.0,0.0
+saved three-shot,Years_amended,all,2021,1,0,0.0,0.0,0.0
+saved three-shot,Years_amended,all,2023,2,0,0.0,0.0,0.0
+saved three-shot,Years_amended,all,2025,2,1,1.0,0.5,0.6666666666666666
+saved v1 baseline,Policy_scope,all,Framework,25,18,1.0,0.72,0.8372093023255813
+saved v1 baseline,Policy_scope,all,Instrument,6,13,0.46153846153846156,1.0,0.631578947368421
+saved v1 baseline,Value_chain_focus,all,Cross-cutting,24,2,1.0,0.08333333333333333,0.15384615384615385
+saved v1 baseline,Value_chain_focus,all,Demand,3,19,0.10526315789473684,0.6666666666666666,0.18181818181818182
+saved v1 baseline,Value_chain_focus,all,Supply,4,8,0.5,1.0,0.6666666666666666
+saved v1 baseline,Value_chain_focus,all,supply; demand,0,2,0.0,0.0,0.0
+saved v1 baseline,Instrument_broad,all,Economic instrument,2,2,0.5,0.5,0.5
+saved v1 baseline,Instrument_broad,all,Information instrument,3,1,1.0,0.3333333333333333,0.5
+saved v1 baseline,Instrument_broad,all,Other,7,4,0.75,0.42857142857142855,0.5454545454545454
+saved v1 baseline,Instrument_broad,all,Regulatory instrument,19,22,0.7727272727272727,0.8947368421052632,0.8292682926829269
+saved v1 baseline,Instrument_broad,all,regulatory instrument; economic instrument,0,1,0.0,0.0,0.0
+saved v1 baseline,Instrument_broad,all,regulatory instrument; information instrument,0,1,0.0,0.0,0.0
+saved v1 baseline,Target_type,all,(none),12,2,1.0,0.16666666666666666,0.2857142857142857
+saved v1 baseline,Target_type,all,CDR,1,25,0.04,1.0,0.07692307692307693
+saved v1 baseline,Target_type,all,cdr; emissions,0,1,0.0,0.0,0.0
+saved v1 baseline,Target_type,all,CO₂ storage,0,1,0.0,0.0,0.0
+saved v1 baseline,Target_type,all,Emissions,18,2,0.5,0.05555555555555555,0.09999999999999999
+saved v1 baseline,Target_binding,all,(none),12,2,1.0,0.16666666666666666,0.2857142857142857
+saved v1 baseline,Target_binding,all,No,19,8,0.0,0.0,0.0
+saved v1 baseline,Target_binding,all,Yes,0,21,0.0,0.0,0.0
+saved v1 baseline,compliance_market_type,all,(none),29,29,0.9655172413793104,0.9655172413793104,0.9655172413793104
+saved v1 baseline,compliance_market_type,all,fully_integrated,0,2,0.0,0.0,0.0
+saved v1 baseline,compliance_market_type,all,limited_share,2,0,0.0,0.0,0.0
+saved v1 baseline,Broad_method,all,CO₂ geological storage,0,1,0.0,0.0,0.0
+saved v1 baseline,Broad_method,all,Conventional CDR,12,4,1.0,0.3333333333333333,0.5
+saved v1 baseline,Broad_method,all,Enabling infrastructure,2,20,0.0,0.0,0.0
+saved v1 baseline,Broad_method,all,Multiple,16,17,0.7647058823529411,0.8125,0.787878787878788
+saved v1 baseline,Broad_method,all,Novel CDR,3,0,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,"Afforestation, reforestation, forest management",18,20,0.75,0.8333333333333334,0.7894736842105262
+saved v1 baseline,Specific_method,all,Afforestation/reforestation,0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Agroforestry,1,5,0.2,1.0,0.33333333333333337
+saved v1 baseline,Specific_method,all,Alkalinity enhancement of water bodies,1,13,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Bio-oil storage,0,6,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Biochar soil amendment,0,12,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Bioenergy with carbon capture and storage (BECCS),3,13,0.07692307692307693,0.3333333333333333,0.125
+saved v1 baseline,Specific_method,all,Biomass burial,0,12,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Biomass carbon removal and storage (BiCRS),0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Biomass sinking,1,13,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Carbon Capture Utilization & Storage (CCUS),0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,CO₂ geological storage,3,20,0.1,0.6666666666666666,0.1739130434782609
+saved v1 baseline,Specific_method,all,CO₂ transport,0,19,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Direct air capture with geological storage (DACCS),3,13,0.07692307692307693,0.3333333333333333,0.125
+saved v1 baseline,Specific_method,all,Direct air capture with storage (DACS),0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Direct ocean carbon capture and storage,1,13,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Durable wood products,0,8,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Enhanced mineralization,0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Enhanced weathering,2,11,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Marine (Ocean-based) CDR,0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,"Mineral products (e.g. CO₂-cured concrete, aggregates)",0,12,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Multiple,10,13,0.5384615384615384,0.7,0.608695652173913
+saved v1 baseline,Specific_method,all,Ocean fertilisation,1,13,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Peatland and coastal wetland restoration,4,10,0.2,0.5,0.28571428571428575
+saved v1 baseline,Specific_method,all,Soil carbon sequestration,0,1,0.0,0.0,0.0
+saved v1 baseline,Specific_method,all,Soil carbon sequestration in croplands & grasslands,11,17,0.47058823529411764,0.7272727272727273,0.5714285714285714
+saved v1 baseline,Instrument_type,all,capital_subsidy,0,15,0.0,0.0,0.0
+saved v1 baseline,Instrument_type,all,community_safeguard,0,23,0.0,0.0,0.0
+saved v1 baseline,Instrument_type,all,compliance_market_integration,2,4,0.25,0.5,0.3333333333333333
+saved v1 baseline,Instrument_type,all,crediting_mechanism,0,3,0.0,0.0,0.0
+saved v1 baseline,Instrument_type,all,mrv_standard,4,27,0.07407407407407407,0.5,0.12903225806451613
+saved v1 baseline,Instrument_type,all,operating_subsidy,0,17,0.0,0.0,0.0
+saved v1 baseline,Instrument_type,all,Other,7,13,0.15384615384615385,0.2857142857142857,0.2
+saved v1 baseline,Instrument_type,all,public_loan,0,18,0.0,0.0,0.0
+saved v1 baseline,Instrument_type,all,public_procurement,1,22,0.045454545454545456,1.0,0.08695652173913045
+saved v1 baseline,Instrument_type,all,rd_d_funding,1,25,0.04,1.0,0.07692307692307693
+saved v1 baseline,Instrument_type,all,regulatory_safeguard,2,26,0.038461538461538464,0.5,0.07142857142857144
+saved v1 baseline,Instrument_type,all,target,19,27,0.7037037037037037,1.0,0.8260869565217391
+saved v1 baseline,Instrument_type,all,tax_incentive,0,16,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2014,1,0,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2017,1,0,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2021,1,2,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2022,0,1,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2023,2,0,0.0,0.0,0.0
+saved v1 baseline,Years_amended,all,2025,2,1,1.0,0.5,0.6666666666666666

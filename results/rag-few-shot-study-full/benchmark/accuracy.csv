@@ -1,0 +1,133 @@
+﻿split,variant,run,n,field,accuracy,ci_low,ci_high,macro_f1,jaccard
+test,raw,RAG + few-shot,24,core mean,0.6180555555555555,0.5208333333333334,0.7013888888888888,,
+test,raw,RAG + few-shot,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+test,raw,RAG + few-shot,24,Value_chain_focus,0.625,,,0.3272727272727272,
+test,raw,RAG + few-shot,24,Instrument_broad,0.7916666666666666,,,0.6949404761904762,
+test,raw,RAG + few-shot,24,Target_type,0.625,,,0.48888888888888893,
+test,raw,RAG + few-shot,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+test,raw,RAG + few-shot,24,compliance_market_type,0.9166666666666666,,,0.4888888888888889,
+test,raw,RAG + few-shot,24,Broad_method,0.4583333333333333,,,0.3273809523809524,0.4791666666666667
+test,raw,RAG + few-shot,24,Specific_method,0.25,,,0.178868258178603,0.3958333333333333
+test,raw,RAG + few-shot,24,Instrument_type,0.625,,,0.4025252525252525,0.6805555555555555
+test,raw,RAG + few-shot,24,Years_amended,0.875,,,0.0,0.875
+test,raw,RAG only,24,core mean,0.5138888888888888,0.4375,0.5972222222222222,,
+test,raw,RAG only,24,Policy_scope,0.9166666666666666,,,0.8095238095238095,
+test,raw,RAG only,24,Value_chain_focus,0.6666666666666666,,,0.48148148148148145,
+test,raw,RAG only,24,Instrument_broad,0.6666666666666666,,,0.5852150537634409,
+test,raw,RAG only,24,Target_type,0.125,,,0.1450980392156863,
+test,raw,RAG only,24,Target_binding,0.0,,,0.0,
+test,raw,RAG only,24,compliance_market_type,0.9583333333333334,,,0.5,
+test,raw,RAG only,24,Broad_method,0.5416666666666666,,,0.2597402597402597,0.5416666666666666
+test,raw,RAG only,24,Specific_method,0.16666666666666666,,,0.12305194805194807,0.25032977804359385
+test,raw,RAG only,24,Instrument_type,0.125,,,0.37858220211161386,0.34416937229437233
+test,raw,RAG only,24,Years_amended,0.7083333333333334,,,0.0,0.7083333333333334
+test,raw,few-shot only,24,core mean,0.5208333333333334,0.4375,0.6041666666666666,,
+test,raw,few-shot only,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+test,raw,few-shot only,24,Value_chain_focus,0.4166666666666667,,,0.24761904761904763,
+test,raw,few-shot only,24,Instrument_broad,0.7083333333333334,,,0.5392156862745098,
+test,raw,few-shot only,24,Target_type,0.375,,,0.3703703703703704,
+test,raw,few-shot only,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+test,raw,few-shot only,24,compliance_market_type,0.7916666666666666,,,0.45238095238095233,
+test,raw,few-shot only,24,Broad_method,0.5,,,0.3916666666666667,0.5416666666666666
+test,raw,few-shot only,24,Specific_method,0.125,,,0.2597875326178532,0.3392939814814815
+test,raw,few-shot only,24,Instrument_type,0.4166666666666667,,,0.30392156862745096,0.5069444444444444
+test,raw,few-shot only,24,Years_amended,0.875,,,0.0,0.875
+test,rules,RAG + few-shot,24,core mean,0.6527777777777777,0.5625,0.7291666666666666,,
+test,rules,RAG + few-shot,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+test,rules,RAG + few-shot,24,Value_chain_focus,0.75,,,0.3815789473684211,
+test,rules,RAG + few-shot,24,Instrument_broad,0.7916666666666666,,,0.6949404761904762,
+test,rules,RAG + few-shot,24,Target_type,0.7916666666666666,,,0.5440613026819924,
+test,rules,RAG + few-shot,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+test,rules,RAG + few-shot,24,compliance_market_type,0.9166666666666666,,,0.4888888888888889,
+test,rules,RAG + few-shot,24,Broad_method,0.4583333333333333,,,0.3273809523809524,0.4791666666666667
+test,rules,RAG + few-shot,24,Specific_method,0.25,,,0.178868258178603,0.3958333333333333
+test,rules,RAG + few-shot,24,Instrument_type,0.7083333333333334,,,0.5025252525252525,0.7222222222222222
+test,rules,RAG + few-shot,24,Years_amended,0.875,,,0.0,0.875
+test,rules,RAG only,24,core mean,0.6319444444444445,0.5277777777777778,0.7361111111111112,,
+test,rules,RAG only,24,Policy_scope,0.9166666666666666,,,0.8095238095238095,
+test,rules,RAG only,24,Value_chain_focus,0.7916666666666666,,,0.6239316239316239,
+test,rules,RAG only,24,Instrument_broad,0.75,,,0.6287878787878788,
+test,rules,RAG only,24,Target_type,0.625,,,0.3885057471264368,
+test,rules,RAG only,24,Target_binding,0.0,,,0.0,
+test,rules,RAG only,24,compliance_market_type,0.9583333333333334,,,0.5,
+test,rules,RAG only,24,Broad_method,0.5416666666666666,,,0.2597402597402597,0.5416666666666666
+test,rules,RAG only,24,Specific_method,0.16666666666666666,,,0.12305194805194807,0.25032977804359385
+test,rules,RAG only,24,Instrument_type,0.625,,,0.47222222222222215,0.6597222222222222
+test,rules,RAG only,24,Years_amended,0.7083333333333334,,,0.0,0.7083333333333334
+test,rules,few-shot only,24,core mean,0.6041666666666666,0.5138888888888888,0.6875,,
+test,rules,few-shot only,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+test,rules,few-shot only,24,Value_chain_focus,0.6666666666666666,,,0.3444444444444444,
+test,rules,few-shot only,24,Instrument_broad,0.7083333333333334,,,0.5392156862745098,
+test,rules,few-shot only,24,Target_type,0.7916666666666666,,,0.5555555555555556,
+test,rules,few-shot only,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+test,rules,few-shot only,24,compliance_market_type,0.7916666666666666,,,0.45238095238095233,
+test,rules,few-shot only,24,Broad_method,0.5,,,0.3916666666666667,0.5416666666666666
+test,rules,few-shot only,24,Specific_method,0.125,,,0.2597875326178532,0.3392939814814815
+test,rules,few-shot only,24,Instrument_type,0.6666666666666666,,,0.4668109668109668,0.6805555555555555
+test,rules,few-shot only,24,Years_amended,0.875,,,0.0,0.875
+all,raw,RAG + few-shot,24,core mean,0.6180555555555555,0.5208333333333334,0.7013888888888888,,
+all,raw,RAG + few-shot,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+all,raw,RAG + few-shot,24,Value_chain_focus,0.625,,,0.3272727272727272,
+all,raw,RAG + few-shot,24,Instrument_broad,0.7916666666666666,,,0.6949404761904762,
+all,raw,RAG + few-shot,24,Target_type,0.625,,,0.48888888888888893,
+all,raw,RAG + few-shot,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+all,raw,RAG + few-shot,24,compliance_market_type,0.9166666666666666,,,0.4888888888888889,
+all,raw,RAG + few-shot,24,Broad_method,0.4583333333333333,,,0.3273809523809524,0.4791666666666667
+all,raw,RAG + few-shot,24,Specific_method,0.25,,,0.178868258178603,0.3958333333333333
+all,raw,RAG + few-shot,24,Instrument_type,0.625,,,0.4025252525252525,0.6805555555555555
+all,raw,RAG + few-shot,24,Years_amended,0.875,,,0.0,0.875
+all,raw,RAG only,24,core mean,0.5138888888888888,0.4375,0.5972222222222222,,
+all,raw,RAG only,24,Policy_scope,0.9166666666666666,,,0.8095238095238095,
+all,raw,RAG only,24,Value_chain_focus,0.6666666666666666,,,0.48148148148148145,
+all,raw,RAG only,24,Instrument_broad,0.6666666666666666,,,0.5852150537634409,
+all,raw,RAG only,24,Target_type,0.125,,,0.1450980392156863,
+all,raw,RAG only,24,Target_binding,0.0,,,0.0,
+all,raw,RAG only,24,compliance_market_type,0.9583333333333334,,,0.5,
+all,raw,RAG only,24,Broad_method,0.5416666666666666,,,0.2597402597402597,0.5416666666666666
+all,raw,RAG only,24,Specific_method,0.16666666666666666,,,0.12305194805194807,0.25032977804359385
+all,raw,RAG only,24,Instrument_type,0.125,,,0.37858220211161386,0.34416937229437233
+all,raw,RAG only,24,Years_amended,0.7083333333333334,,,0.0,0.7083333333333334
+all,raw,few-shot only,24,core mean,0.5208333333333334,0.4375,0.6041666666666666,,
+all,raw,few-shot only,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+all,raw,few-shot only,24,Value_chain_focus,0.4166666666666667,,,0.24761904761904763,
+all,raw,few-shot only,24,Instrument_broad,0.7083333333333334,,,0.5392156862745098,
+all,raw,few-shot only,24,Target_type,0.375,,,0.3703703703703704,
+all,raw,few-shot only,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+all,raw,few-shot only,24,compliance_market_type,0.7916666666666666,,,0.45238095238095233,
+all,raw,few-shot only,24,Broad_method,0.5,,,0.3916666666666667,0.5416666666666666
+all,raw,few-shot only,24,Specific_method,0.125,,,0.2597875326178532,0.3392939814814815
+all,raw,few-shot only,24,Instrument_type,0.4166666666666667,,,0.30392156862745096,0.5069444444444444
+all,raw,few-shot only,24,Years_amended,0.875,,,0.0,0.875
+all,rules,RAG + few-shot,24,core mean,0.6527777777777777,0.5625,0.7291666666666666,,
+all,rules,RAG + few-shot,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+all,rules,RAG + few-shot,24,Value_chain_focus,0.75,,,0.3815789473684211,
+all,rules,RAG + few-shot,24,Instrument_broad,0.7916666666666666,,,0.6949404761904762,
+all,rules,RAG + few-shot,24,Target_type,0.7916666666666666,,,0.5440613026819924,
+all,rules,RAG + few-shot,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+all,rules,RAG + few-shot,24,compliance_market_type,0.9166666666666666,,,0.4888888888888889,
+all,rules,RAG + few-shot,24,Broad_method,0.4583333333333333,,,0.3273809523809524,0.4791666666666667
+all,rules,RAG + few-shot,24,Specific_method,0.25,,,0.178868258178603,0.3958333333333333
+all,rules,RAG + few-shot,24,Instrument_type,0.7083333333333334,,,0.5025252525252525,0.7222222222222222
+all,rules,RAG + few-shot,24,Years_amended,0.875,,,0.0,0.875
+all,rules,RAG only,24,core mean,0.6319444444444445,0.5277777777777778,0.7361111111111112,,
+all,rules,RAG only,24,Policy_scope,0.9166666666666666,,,0.8095238095238095,
+all,rules,RAG only,24,Value_chain_focus,0.7916666666666666,,,0.6239316239316239,
+all,rules,RAG only,24,Instrument_broad,0.75,,,0.6287878787878788,
+all,rules,RAG only,24,Target_type,0.625,,,0.3885057471264368,
+all,rules,RAG only,24,Target_binding,0.0,,,0.0,
+all,rules,RAG only,24,compliance_market_type,0.9583333333333334,,,0.5,
+all,rules,RAG only,24,Broad_method,0.5416666666666666,,,0.2597402597402597,0.5416666666666666
+all,rules,RAG only,24,Specific_method,0.16666666666666666,,,0.12305194805194807,0.25032977804359385
+all,rules,RAG only,24,Instrument_type,0.625,,,0.47222222222222215,0.6597222222222222
+all,rules,RAG only,24,Years_amended,0.7083333333333334,,,0.0,0.7083333333333334
+all,rules,few-shot only,24,core mean,0.6041666666666666,0.5138888888888888,0.6875,,
+all,rules,few-shot only,24,Policy_scope,0.9583333333333334,,,0.9316239316239316,
+all,rules,few-shot only,24,Value_chain_focus,0.6666666666666666,,,0.3444444444444444,
+all,rules,few-shot only,24,Instrument_broad,0.7083333333333334,,,0.5392156862745098,
+all,rules,few-shot only,24,Target_type,0.7916666666666666,,,0.5555555555555556,
+all,rules,few-shot only,24,Target_binding,0.20833333333333334,,,0.33333333333333337,
+all,rules,few-shot only,24,compliance_market_type,0.7916666666666666,,,0.45238095238095233,
+all,rules,few-shot only,24,Broad_method,0.5,,,0.3916666666666667,0.5416666666666666
+all,rules,few-shot only,24,Specific_method,0.125,,,0.2597875326178532,0.3392939814814815
+all,rules,few-shot only,24,Instrument_type,0.6666666666666666,,,0.4668109668109668,0.6805555555555555
+all,rules,few-shot only,24,Years_amended,0.875,,,0.0,0.875

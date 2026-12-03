@@ -1,0 +1,146 @@
+﻿category,name,n,field,label_set,k,share
+1,NDCs,64,Instrument_type,target,64,1.0
+1,NDCs,64,Specific_method,Multiple,24,0.375
+1,NDCs,64,Specific_method,"Afforestation, reforestation, forest management",13,0.203125
+1,NDCs,64,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",7,0.109375
+2,Climate framework laws,14,Instrument_type,target,11,0.7857142857142857
+2,Climate framework laws,14,Instrument_type,Other,1,0.07142857142857142
+2,Climate framework laws,14,Instrument_type,mrv_standard,1,0.07142857142857142
+2,Climate framework laws,14,Specific_method,Multiple,12,0.8571428571428571
+2,Climate framework laws,14,Specific_method,"Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",2,0.14285714285714285
+3,Economy-wide strategies,29,Instrument_type,target,16,0.5517241379310345
+3,Economy-wide strategies,29,Instrument_type,Other,11,0.3793103448275862
+3,Economy-wide strategies,29,Instrument_type,Other; target,2,0.06896551724137931
+3,Economy-wide strategies,29,Specific_method,Multiple,7,0.2413793103448276
+3,Economy-wide strategies,29,Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Soil carbon sequestration in croplands & grasslands",3,0.10344827586206896
+3,Economy-wide strategies,29,Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)",3,0.10344827586206896
+4,Dedicated CDR strategies,4,Instrument_type,Other,3,0.75
+4,Dedicated CDR strategies,4,Instrument_type,target,1,0.25
+4,Dedicated CDR strategies,4,Specific_method,Multiple,3,0.75
+4,Dedicated CDR strategies,4,Specific_method,"Afforestation, reforestation, forest management; Alkalinity enhancement of water bodies; Bioenergy with carbon capture and storage (BECCS); Biomass sinking; Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Enhanced weathering; Ocean fertilisation; Soil carbon sequestration in croplands & grasslands",1,0.25
+5,Industry and CCUS strategies,14,Instrument_type,Other,8,0.5714285714285714
+5,Industry and CCUS strategies,14,Instrument_type,Other; rd_d_funding,3,0.21428571428571427
+5,Industry and CCUS strategies,14,Instrument_type,target,2,0.14285714285714285
+5,Industry and CCUS strategies,14,Specific_method,Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; CO₂ transport,5,0.35714285714285715
+5,Industry and CCUS strategies,14,Specific_method,Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; CO₂ transport; Direct air capture with geological storage (DACCS),3,0.21428571428571427
+5,Industry and CCUS strategies,14,Specific_method,Multiple,2,0.14285714285714285
+6,Land strategies,31,Instrument_type,Other,18,0.5806451612903226
+6,Land strategies,31,Instrument_type,target,8,0.25806451612903225
+6,Land strategies,31,Instrument_type,(empty),2,0.06451612903225806
+6,Land strategies,31,Specific_method,"Afforestation, reforestation, forest management",16,0.5161290322580645
+6,Land strategies,31,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",3,0.0967741935483871
+6,Land strategies,31,Specific_method,Peatland and coastal wetland restoration,3,0.0967741935483871
+7,REDD+ and forest conservation plans,7,Instrument_type,Other,5,0.7142857142857143
+7,REDD+ and forest conservation plans,7,Instrument_type,Other; regulatory_safeguard,2,0.2857142857142857
+7,REDD+ and forest conservation plans,7,Specific_method,"Afforestation, reforestation, forest management",5,0.7142857142857143
+7,REDD+ and forest conservation plans,7,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",1,0.14285714285714285
+7,REDD+ and forest conservation plans,7,Specific_method,"Afforestation, reforestation, forest management; Durable wood products; Peatland and coastal wetland restoration",1,0.14285714285714285
+8,"Adaptation, biodiversity, desertification plans",7,Instrument_type,Other,5,0.7142857142857143
+8,"Adaptation, biodiversity, desertification plans",7,Instrument_type,target,2,0.2857142857142857
+8,"Adaptation, biodiversity, desertification plans",7,Specific_method,"Afforestation, reforestation, forest management; Agroforestry",2,0.2857142857142857
+8,"Adaptation, biodiversity, desertification plans",7,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",2,0.2857142857142857
+8,"Adaptation, biodiversity, desertification plans",7,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",1,0.14285714285714285
+9,Biomass and mineral input strategies,4,Instrument_type,Other,3,0.75
+9,Biomass and mineral input strategies,4,Instrument_type,Other; regulatory_safeguard,1,0.25
+9,Biomass and mineral input strategies,4,Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS)",2,0.5
+9,Biomass and mineral input strategies,4,Specific_method,Multiple,1,0.25
+9,Biomass and mineral input strategies,4,Specific_method,Enhanced weathering,1,0.25
+10,Ocean strategies,1,Instrument_type,Other,1,1.0
+10,Ocean strategies,1,Specific_method,Alkalinity enhancement of water bodies; Biomass sinking; Direct ocean carbon capture and storage; Ocean fertilisation,1,1.0
+11,Planting and restoration funding,23,Instrument_type,capital_subsidy; operating_subsidy,19,0.8260869565217391
+11,Planting and restoration funding,23,Instrument_type,operating_subsidy,1,0.043478260869565216
+11,Planting and restoration funding,23,Instrument_type,capital_subsidy,1,0.043478260869565216
+11,Planting and restoration funding,23,Specific_method,"Afforestation, reforestation, forest management",13,0.5652173913043478
+11,Planting and restoration funding,23,Specific_method,Peatland and coastal wetland restoration,4,0.17391304347826086
+11,Planting and restoration funding,23,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",3,0.13043478260869565
+12,Farmer support and ecosystem payments,12,Instrument_type,operating_subsidy,7,0.5833333333333334
+12,Farmer support and ecosystem payments,12,Instrument_type,capital_subsidy; operating_subsidy,4,0.3333333333333333
+12,Farmer support and ecosystem payments,12,Instrument_type,capital_subsidy,1,0.08333333333333333
+12,Farmer support and ecosystem payments,12,Specific_method,"Afforestation, reforestation, forest management",2,0.16666666666666666
+12,Farmer support and ecosystem payments,12,Specific_method,Soil carbon sequestration in croplands & grasslands,2,0.16666666666666666
+12,Farmer support and ecosystem payments,12,Specific_method,Agroforestry; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands,1,0.08333333333333333
+13,Compensation and restoration contributions,3,Instrument_type,mrv_standard; regulatory_safeguard,1,0.3333333333333333
+13,Compensation and restoration contributions,3,Instrument_type,capital_subsidy; operating_subsidy; regulatory_safeguard,1,0.3333333333333333
+13,Compensation and restoration contributions,3,Instrument_type,capital_subsidy; operating_subsidy,1,0.3333333333333333
+13,Compensation and restoration contributions,3,Specific_method,"Afforestation, reforestation, forest management",2,0.6666666666666666
+13,Compensation and restoration contributions,3,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",1,0.3333333333333333
+14,CCUS and CO2 infrastructure funding,12,Instrument_type,capital_subsidy,5,0.4166666666666667
+14,CCUS and CO2 infrastructure funding,12,Instrument_type,capital_subsidy; operating_subsidy,5,0.4166666666666667
+14,CCUS and CO2 infrastructure funding,12,Instrument_type,capital_subsidy; rd_d_funding,2,0.16666666666666666
+14,CCUS and CO2 infrastructure funding,12,Specific_method,CO₂ geological storage; CO₂ transport,4,0.3333333333333333
+14,CCUS and CO2 infrastructure funding,12,Specific_method,CO₂ geological storage; Multiple,3,0.25
+14,CCUS and CO2 infrastructure funding,12,Specific_method,"CO₂ geological storage; Mineral products (e.g. CO₂-cured concrete, aggregates)",1,0.08333333333333333
+15,Broad climate and innovation funds,3,Instrument_type,operating_subsidy; rd_d_funding,1,0.3333333333333333
+15,Broad climate and innovation funds,3,Instrument_type,capital_subsidy,1,0.3333333333333333
+15,Broad climate and innovation funds,3,Instrument_type,capital_subsidy; operating_subsidy,1,0.3333333333333333
+15,Broad climate and innovation funds,3,Specific_method,Multiple,1,0.3333333333333333
+15,Broad climate and innovation funds,3,Specific_method,"Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; CO₂ transport; Direct air capture with geological storage (DACCS); Mineral products (e.g. CO₂-cured concrete, aggregates)",1,0.3333333333333333
+15,Broad climate and innovation funds,3,Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage; Soil carbon sequestration in croplands & grasslands",1,0.3333333333333333
+16,"Research, development, demonstration",12,Instrument_type,rd_d_funding,12,1.0
+16,"Research, development, demonstration",12,Specific_method,Multiple,4,0.3333333333333333
+16,"Research, development, demonstration",12,Specific_method,Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; Direct air capture with geological storage (DACCS),2,0.16666666666666666
+16,"Research, development, demonstration",12,Specific_method,Soil carbon sequestration in croplands & grasslands,1,0.08333333333333333
+17,Tax incentives,4,Instrument_type,tax_incentive,4,1.0
+17,Tax incentives,4,Specific_method,"Afforestation, reforestation, forest management",2,0.5
+17,Tax incentives,4,Specific_method,"CO₂ geological storage; Direct air capture with geological storage (DACCS); Mineral products (e.g. CO₂-cured concrete, aggregates)",1,0.25
+17,Tax incentives,4,Specific_method,Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; Direct air capture with geological storage (DACCS),1,0.25
+18,Loans and guarantees,3,Instrument_type,public_loan,2,0.6666666666666666
+18,Loans and guarantees,3,Instrument_type,capital_subsidy; public_loan,1,0.3333333333333333
+18,Loans and guarantees,3,Specific_method,CO₂ geological storage; CO₂ transport,2,0.6666666666666666
+18,Loans and guarantees,3,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",1,0.3333333333333333
+19,Public purchasing and CfDs,6,Instrument_type,public_procurement,5,0.8333333333333334
+19,Public purchasing and CfDs,6,Instrument_type,operating_subsidy; public_procurement,1,0.16666666666666666
+19,Public purchasing and CfDs,6,Specific_method,CO₂ geological storage; Multiple,2,0.3333333333333333
+19,Public purchasing and CfDs,6,Specific_method,"Afforestation, reforestation, forest management",1,0.16666666666666666
+19,Public purchasing and CfDs,6,Specific_method,Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Multiple,1,0.16666666666666666
+20,Crediting and certification,13,Instrument_type,crediting_mechanism; mrv_standard,7,0.5384615384615384
+20,Crediting and certification,13,Instrument_type,mrv_standard; regulatory_safeguard,3,0.23076923076923078
+20,Crediting and certification,13,Instrument_type,compliance_market_integration; mrv_standard; regulatory_safeguard,1,0.07692307692307693
+20,Crediting and certification,13,Specific_method,Multiple,3,0.23076923076923078
+20,Crediting and certification,13,Specific_method,"Afforestation, reforestation, forest management",2,0.15384615384615385
+20,Crediting and certification,13,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",1,0.07692307692307693
+21,Compliance markets and carbon taxes,11,Instrument_type,compliance_market_integration; mrv_standard,6,0.5454545454545454
+21,Compliance markets and carbon taxes,11,Instrument_type,compliance_market_integration,2,0.18181818181818182
+21,Compliance markets and carbon taxes,11,Instrument_type,compliance_market_integration; regulatory_safeguard,1,0.09090909090909091
+21,Compliance markets and carbon taxes,11,Specific_method,Multiple,5,0.45454545454545453
+21,Compliance markets and carbon taxes,11,Specific_method,"Afforestation, reforestation, forest management",2,0.18181818181818182
+21,Compliance markets and carbon taxes,11,Specific_method,"Afforestation, reforestation, forest management; Biochar soil amendment; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Soil carbon sequestration in croplands & grasslands",1,0.09090909090909091
+22,"Market strategy, trading rules, registries",5,Instrument_type,compliance_market_integration,1,0.2
+22,"Market strategy, trading rules, registries",5,Instrument_type,Other; mrv_standard,1,0.2
+22,"Market strategy, trading rules, registries",5,Instrument_type,crediting_mechanism; mrv_standard,1,0.2
+22,"Market strategy, trading rules, registries",5,Specific_method,Multiple,5,1.0
+23,"CO2 capture, transport and storage rules",13,Instrument_type,mrv_standard; regulatory_safeguard,8,0.6153846153846154
+23,"CO2 capture, transport and storage rules",13,Instrument_type,regulatory_safeguard,4,0.3076923076923077
+23,"CO2 capture, transport and storage rules",13,Instrument_type,rd_d_funding; regulatory_safeguard,1,0.07692307692307693
+23,"CO2 capture, transport and storage rules",13,Specific_method,CO₂ geological storage,5,0.38461538461538464
+23,"CO2 capture, transport and storage rules",13,Specific_method,CO₂ geological storage; CO₂ transport,5,0.38461538461538464
+23,"CO2 capture, transport and storage rules",13,Specific_method,Bioenergy with carbon capture and storage (BECCS); CO₂ geological storage; Direct air capture with geological storage (DACCS),2,0.15384615384615385
+24,CO2 storage capacity requirement,1,Instrument_type,target,1,1.0
+24,CO2 storage capacity requirement,1,Specific_method,CO₂ geological storage,1,1.0
+25,"Forest, soil, peat and nature protection",13,Instrument_type,regulatory_safeguard,12,0.9230769230769231
+25,"Forest, soil, peat and nature protection",13,Instrument_type,target,1,0.07692307692307693
+25,"Forest, soil, peat and nature protection",13,Specific_method,"Afforestation, reforestation, forest management",6,0.46153846153846156
+25,"Forest, soil, peat and nature protection",13,Specific_method,Soil carbon sequestration in croplands & grasslands,2,0.15384615384615385
+25,"Forest, soil, peat and nature protection",13,Specific_method,Multiple,2,0.15384615384615385
+26,Environmental assessment and participation,4,Instrument_type,regulatory_safeguard,2,0.5
+26,Environmental assessment and participation,4,Instrument_type,mrv_standard; regulatory_safeguard,1,0.25
+26,Environmental assessment and participation,4,Instrument_type,community_safeguard,1,0.25
+26,Environmental assessment and participation,4,Specific_method,Multiple,3,0.75
+26,Environmental assessment and participation,4,Specific_method,"Afforestation, reforestation, forest management",1,0.25
+27,Rules for CDR at sea,1,Instrument_type,regulatory_safeguard,1,1.0
+27,Rules for CDR at sea,1,Specific_method,Alkalinity enhancement of water bodies; Biomass sinking; Direct ocean carbon capture and storage; Ocean fertilisation,1,1.0
+28,Soil input rules,1,Instrument_type,mrv_standard; regulatory_safeguard,1,1.0
+28,Soil input rules,1,Specific_method,Enhanced weathering,1,1.0
+29,MRV and accounting rules,6,Instrument_type,mrv_standard,5,0.8333333333333334
+29,MRV and accounting rules,6,Instrument_type,mrv_standard; regulatory_safeguard,1,0.16666666666666666
+29,MRV and accounting rules,6,Specific_method,Soil carbon sequestration in croplands & grasslands,2,0.3333333333333333
+29,MRV and accounting rules,6,Specific_method,"Afforestation, reforestation, forest management",2,0.3333333333333333
+29,MRV and accounting rules,6,Specific_method,"Mineral products (e.g. CO₂-cured concrete, aggregates)",1,0.16666666666666666
+30,Technical assistance and catalogues,5,Instrument_type,Other,2,0.4
+30,Technical assistance and catalogues,5,Instrument_type,operating_subsidy; rd_d_funding,1,0.2
+30,Technical assistance and catalogues,5,Instrument_type,operating_subsidy,1,0.2
+30,Technical assistance and catalogues,5,Specific_method,Multiple,1,0.2
+30,Technical assistance and catalogues,5,Specific_method,"Afforestation, reforestation, forest management",1,0.2
+30,Technical assistance and catalogues,5,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",1,0.2
+31,Environmental claims rules,1,Instrument_type,regulatory_safeguard,1,1.0
+31,Environmental claims rules,1,Specific_method,Multiple,1,1.0

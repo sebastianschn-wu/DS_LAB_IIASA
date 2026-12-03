@@ -1,0 +1,905 @@
+﻿run,sheet_row,Jurisdiction,Document_full_title,field,expert,model
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Value_chain_focus,Demand,Supply
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,compliance_market_type,limited_share,
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Broad_method,Multiple,Conventional CDR
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Instrument_type,mrv_standard; regulatory_safeguard; compliance_market_integration,crediting_mechanism
+RAG + few-shot,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Years_amended,2014; 2023,2012; 2018
+RAG + few-shot,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Target_binding,No,Yes
+RAG + few-shot,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,61,European Union,EU Nationally Determined Contribution 2035,Target_binding,No,Yes
+RAG + few-shot,61,European Union,EU Nationally Determined Contribution 2035,Specific_method,Multiple,Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Multiple
+RAG + few-shot,61,European Union,EU Nationally Determined Contribution 2035,Instrument_type,target,target; mrv_standard
+RAG + few-shot,64,Argentina,First Nationally Determined Contribution (NDC),Target_binding,No,Yes
+RAG + few-shot,64,Argentina,First Nationally Determined Contribution (NDC),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_broad,Information instrument,Regulatory instrument
+RAG + few-shot,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_type,,CDR
+RAG + few-shot,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_binding,,Yes
+RAG + few-shot,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_type,Other,target; mrv_standard
+RAG + few-shot,73,Argentina,National Forest Extension Programme (ProNEFor),Policy_scope,Instrument,Framework
+RAG + few-shot,73,Argentina,National Forest Extension Programme (ProNEFor),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_broad,Economic instrument,Other
+RAG + few-shot,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_type,operating_subsidy,Other
+RAG + few-shot,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_broad,Information instrument,Regulatory instrument
+RAG + few-shot,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Target_binding,No,Yes
+RAG + few-shot,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Broad_method,Multiple,Enabling infrastructure
+RAG + few-shot,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Carbon capture and storage (CCS); Carbon capture, use and storage (CCUS); Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding
+RAG + few-shot,85,Brazil,National Fertilizer Plan (2022–2050),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,85,Brazil,National Fertilizer Plan (2022–2050),Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,85,Brazil,National Fertilizer Plan (2022–2050),Broad_method,Novel CDR,Enabling infrastructure
+RAG + few-shot,85,Brazil,National Fertilizer Plan (2022–2050),Specific_method,Enhanced weathering,Soil carbon sequestration in croplands & grasslands
+RAG + few-shot,85,Brazil,National Fertilizer Plan (2022–2050),Years_amended,,2023
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Policy_scope,Instrument,Framework
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Instrument_broad,Economic instrument,Regulatory instrument
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Target_type,,Emissions
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Target_binding,,Yes
+RAG + few-shot,88,Brazil,Floresta+ Amazon Project,Instrument_type,operating_subsidy,target; mrv_standard
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Policy_scope,Instrument,Other
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Instrument_broad,Regulatory instrument,Other
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Broad_method,Novel CDR,Enabling infrastructure
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Specific_method,Enhanced weathering,CO₂ geological storage; CO₂ transport; Multiple
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Instrument_type,regulatory_safeguard; mrv_standard,Other
+RAG + few-shot,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Years_amended,2016,
+RAG + few-shot,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Target_binding,No,Yes
+RAG + few-shot,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Multiple
+RAG + few-shot,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Target_binding,No,Yes
+RAG + few-shot,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Broad_method,Multiple,Conventional CDR
+RAG + few-shot,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration",Multiple
+RAG + few-shot,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Broad_method,Multiple,Conventional CDR
+RAG + few-shot,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),Instrument_broad,Regulatory instrument,Economic instrument
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),compliance_market_type,limited_share,voluntary
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),Broad_method,Multiple,Enabling infrastructure
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),Specific_method,Multiple,CO₂ geological storage; CO₂ transport
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; crediting_mechanism
+RAG + few-shot,105,Canada,Output-Based Pricing System (OBPS),Years_amended,2023,
+RAG + few-shot,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_type,,Emissions
+RAG + few-shot,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_binding,,Yes
+RAG + few-shot,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Specific_method,"Afforestation, reforestation, forest management; Durable wood products","Afforestation, reforestation, forest management"
+RAG + few-shot,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Instrument_type,Other,target
+RAG + few-shot,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Target_type,Emissions,Emissions; CDR
+RAG + few-shot,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Target_binding,No,Yes
+RAG + few-shot,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Years_amended,2017; 2021,
+RAG + few-shot,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_type,Emissions,Emissions; CDR
+RAG + few-shot,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_binding,No,Yes
+RAG + few-shot,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Instrument_broad,Information instrument,Other
+RAG + few-shot,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Instrument_type,mrv_standard,Other
+RAG + few-shot,131,France,EU Updated Nationally Determined Contribution (2020) [France],Target_binding,No,Yes
+RAG + few-shot,131,France,EU Updated Nationally Determined Contribution (2020) [France],Broad_method,Multiple,Conventional CDR
+RAG + few-shot,131,France,EU Updated Nationally Determined Contribution (2020) [France],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,133,France,EU Nationally Determined Contribution 2035 [France],Target_binding,No,Yes
+RAG + few-shot,133,France,EU Nationally Determined Contribution 2035 [France],Specific_method,Multiple,Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Multiple
+RAG + few-shot,133,France,EU Nationally Determined Contribution 2035 [France],Instrument_type,target,target; mrv_standard
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_broad,Economic instrument,Other
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_type,,CDR
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_binding,,Yes
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Specific_method,"Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_type,capital_subsidy; operating_subsidy,rd_d_funding; operating_subsidy
+RAG + few-shot,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Years_amended,2025,
+RAG + few-shot,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_type,Emissions,CDR
+RAG + few-shot,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_binding,No,Yes
+RAG + few-shot,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management"
+RAG + few-shot,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Instrument_type,target; Other,Other
+RAG + few-shot,142,Indonesia,REDD+ National Strategy 2021–2030,Value_chain_focus,Cross-cutting,Supply
+RAG + few-shot,142,Indonesia,REDD+ National Strategy 2021–2030,Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,142,Indonesia,REDD+ National Strategy 2021–2030,Target_type,,CDR
+RAG + few-shot,142,Indonesia,REDD+ National Strategy 2021–2030,Target_binding,,Yes
+RAG + few-shot,142,Indonesia,REDD+ National Strategy 2021–2030,Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard
+RAG + few-shot,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Target_type,Emissions,
+RAG + few-shot,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Target_binding,No,
+RAG + few-shot,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Specific_method,"Afforestation, reforestation, forest management; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Instrument_type,target,Other
+RAG + few-shot,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Years_amended,2022,
+RAG + few-shot,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_type,Emissions,CDR; Emissions
+RAG + few-shot,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_binding,No,Yes
+RAG + few-shot,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Bioenergy with carbon capture and storage (BECCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Target_binding,No,Yes
+RAG + few-shot,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+RAG + few-shot,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Target_binding,No,Yes
+RAG + few-shot,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Broad_method,Multiple,Conventional CDR
+RAG + few-shot,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Target_binding,No,Yes
+RAG + few-shot,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Specific_method,Multiple,Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Multiple
+RAG + few-shot,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Instrument_type,target,target; mrv_standard
+RAG + few-shot,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Target_binding,No,Yes
+RAG + few-shot,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Broad_method,Multiple,Conventional CDR
+RAG + few-shot,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Multiple","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_procurement
+RAG + few-shot,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Target_binding,No,Yes
+RAG + few-shot,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Multiple","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG + few-shot,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Multiple,Conventional CDR
+RAG + few-shot,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,Multiple,"Afforestation, reforestation, forest management"
+RAG + few-shot,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG + few-shot,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Target_binding,No,Yes
+RAG + few-shot,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Target_binding,No,Yes
+RAG + few-shot,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Target_binding,No,Yes
+RAG + few-shot,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG + few-shot,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Broad_method,Multiple,Conventional CDR; Enabling infrastructure
+RAG + few-shot,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Carbon capture, utilization and storage (CCUS); CO₂ geological storage"
+RAG + few-shot,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+RAG + few-shot,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Instrument_broad,Information instrument,Regulatory instrument
+RAG + few-shot,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Target_type,,Emissions
+RAG + few-shot,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Target_binding,,No
+RAG + few-shot,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG + few-shot,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Instrument_type,Other,target; mrv_standard
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,Instrument_broad,Regulatory instrument,Economic instrument
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,compliance_market_type,separate_track,fully_integrated
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,Broad_method,Novel CDR,Enabling infrastructure
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,Specific_method,Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS),CO₂ geological storage; CO₂ transport
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; crediting_mechanism
+RAG + few-shot,225,United Kingdom,UK Emissions Trading Scheme,Years_amended,2025,
+RAG + few-shot,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Target_binding,No,Yes
+RAG + few-shot,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Broad_method,Multiple,Conventional CDR
+RAG + few-shot,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Specific_method,Multiple,"Afforestation, reforestation, forest management"
+RAG + few-shot,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG + few-shot,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Multiple,Conventional CDR
+RAG + few-shot,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration",Multiple
+RAG + few-shot,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Target_binding,No,Yes
+RAG + few-shot,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Target_binding,No,Yes
+RAG + few-shot,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Target_binding,No,Yes
+RAG + few-shot,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Durable wood products; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Multiple"
+RAG + few-shot,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Instrument_type,target,target; mrv_standard
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Policy_scope,Framework,Instrument
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Value_chain_focus,Cross-cutting,Supply
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_broad,Other,Economic instrument
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Specific_method,"Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Enhanced weathering; Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Direct air capture with storage (DACS); Soil carbon sequestration; Biomass carbon removal and storage (BiCRS); Enhanced mineralization; Marine (Ocean-based) CDR; Afforestation/reforestation
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_type,target,rd_d_funding; operating_subsidy
+RAG + few-shot,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Years_amended,2025,
+RAG + few-shot,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,265,United States,Plan to Conserve Global Forests,Target_type,,CDR
+RAG + few-shot,265,United States,Plan to Conserve Global Forests,Target_binding,,No
+RAG + few-shot,265,United States,Plan to Conserve Global Forests,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Durable wood products","Afforestation, reforestation, forest management"
+RAG + few-shot,268,China,China's Updated Nationally Determined Contribution (2021),Target_type,Emissions,Emissions; CDR
+RAG + few-shot,268,China,China's Updated Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG + few-shot,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Target_type,CDR,
+RAG + few-shot,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Target_binding,No,
+RAG + few-shot,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Instrument_type,target,Other
+RAG + few-shot,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_type,,Emissions
+RAG + few-shot,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_binding,,Yes
+RAG + few-shot,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Instrument_type,Other,target
+RAG + few-shot,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Policy_scope,Instrument,Framework
+RAG + few-shot,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Specific_method,Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management"
+RAG + few-shot,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Instrument_type,regulatory_safeguard,regulatory_safeguard; mrv_standard
+RAG + few-shot,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Years_amended,2002; 2009; 2013; 2021,2002
+RAG + few-shot,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Policy_scope,Instrument,Framework
+RAG + few-shot,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Value_chain_focus,Supply,Cross-cutting
+RAG + few-shot,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_broad,Economic instrument,Other
+RAG + few-shot,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_type,capital_subsidy; operating_subsidy; regulatory_safeguard,Other
+RAG + few-shot,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Value_chain_focus,Cross-cutting,Supply
+RAG + few-shot,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Instrument_broad,Information instrument,Economic instrument
+RAG + few-shot,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Instrument_type,mrv_standard,Other
+RAG + few-shot,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Target_binding,No,Yes
+RAG + few-shot,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Broad_method,Multiple,Conventional CDR
+RAG + few-shot,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_type,Emissions,CDR
+RAG + few-shot,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_binding,No,Yes
+RAG + few-shot,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Broad_method,Multiple,Conventional CDR
+RAG + few-shot,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG + few-shot,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Instrument_type,target,target; mrv_standard
+RAG + few-shot,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Target_binding,No,Yes
+RAG + few-shot,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking"
+RAG + few-shot,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_loan; public_procurement
+RAG + few-shot,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Policy_scope,Framework,Instrument
+RAG + few-shot,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+RAG + few-shot,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Specific_method,CO₂ geological storage; CO₂ transport; Bioenergy with carbon capture and storage (BECCS),CO₂ geological storage
+RAG + few-shot,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_type,Other,regulatory_safeguard; mrv_standard
+RAG + few-shot,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+RAG + few-shot,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Years_amended,2025,2025; 2021
+RAG + few-shot,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Policy_scope,Instrument,Framework
+RAG + few-shot,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Target_type,,CO₂ storage
+RAG + few-shot,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Target_binding,,No
+RAG + few-shot,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Broad_method,Novel CDR,Multiple
+RAG + few-shot,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Specific_method,Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking,Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Policy_scope,Instrument,
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Value_chain_focus,Demand,
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_broad,Economic instrument,
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Specific_method,CO₂ geological storage,
+RAG + few-shot,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_type,public_procurement,
+RAG + few-shot,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Value_chain_focus,Demand,Supply
+RAG + few-shot,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+RAG + few-shot,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Specific_method,CO₂ geological storage; Multiple,CO₂ geological storage; CO₂ transport
+RAG + few-shot,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Instrument_type,public_procurement,operating_subsidy
+RAG + few-shot,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG + few-shot,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG + few-shot,312,Russia,Russia Nationally Determined Contribution 2020–2030,Target_binding,No,Yes
+RAG + few-shot,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Target_binding,No,Yes
+RAG + few-shot,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_type,,Emissions
+RAG + few-shot,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_binding,,Yes
+RAG + few-shot,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Instrument_type,Other,target
+RAG + few-shot,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG + few-shot,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG + few-shot,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Target_binding,No,Yes
+RAG + few-shot,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG + few-shot,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Target_binding,No,Yes
+RAG + few-shot,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Broad_method,Multiple,Conventional CDR
+RAG + few-shot,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Instrument_broad,Other,Regulatory instrument
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_type,Emissions,CDR
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_binding,No,Yes
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Broad_method,Multiple,Conventional CDR
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management"
+RAG + few-shot,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Instrument_type,target,target; mrv_standard
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Value_chain_focus,Demand,Supply
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Target_binding,,No
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,compliance_market_type,limited_share,
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Broad_method,Multiple,Enabling infrastructure
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Specific_method,Multiple,CO₂ geological storage; CO₂ transport
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Instrument_type,mrv_standard; regulatory_safeguard; compliance_market_integration,crediting_mechanism; compliance_market_integration
+RAG only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Years_amended,2014; 2023,
+RAG only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Instrument_broad,Regulatory instrument,Other
+RAG only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Target_type,Emissions,CDR
+RAG only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Target_binding,No,Yes
+RAG only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,61,European Union,EU Nationally Determined Contribution 2035,Instrument_broad,Regulatory instrument,Other
+RAG only,61,European Union,EU Nationally Determined Contribution 2035,Target_type,Emissions,CDR; Emissions
+RAG only,61,European Union,EU Nationally Determined Contribution 2035,Target_binding,No,Yes
+RAG only,61,European Union,EU Nationally Determined Contribution 2035,Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,61,European Union,EU Nationally Determined Contribution 2035,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,64,Argentina,First Nationally Determined Contribution (NDC),Target_binding,No,Yes
+RAG only,64,Argentina,First Nationally Determined Contribution (NDC),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard
+RAG only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Policy_scope,Instrument,Framework
+RAG only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Instrument_broad,Economic instrument,Other
+RAG only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Specific_method,"Afforestation, reforestation, forest management","Research, development, and innovation"
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_broad,Information instrument,Regulatory instrument
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_type,,CDR
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_binding,,Yes
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Broad_method,Conventional CDR,Conventional CDR; Enabling infrastructure
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; CO₂ geological storage"
+RAG only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Policy_scope,Instrument,Framework
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Value_chain_focus,Supply,Cross-cutting
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_broad,Economic instrument,Other
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Target_type,,CDR
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Target_binding,,No
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_type,operating_subsidy,target; mrv_standard
+RAG only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_broad,Information instrument,Other
+RAG only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Target_binding,No,Yes
+RAG only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)",CO₂ geological storage; CO₂ transport; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Soil carbon sequestration in croplands & grasslands
+RAG only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_type,target,target; crediting_mechanism; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_procurement
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Value_chain_focus,Supply,Cross-cutting
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Target_type,,CDR
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Target_binding,,No
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Broad_method,Novel CDR,Enabling infrastructure
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Specific_method,Enhanced weathering,Soil carbon sequestration in croplands & grasslands
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Instrument_type,Other,target; mrv_standard
+RAG only,85,Brazil,National Fertilizer Plan (2022–2050),Years_amended,,2023
+RAG only,88,Brazil,Floresta+ Amazon Project,Policy_scope,Instrument,Framework
+RAG only,88,Brazil,Floresta+ Amazon Project,Value_chain_focus,Supply,Cross-cutting
+RAG only,88,Brazil,Floresta+ Amazon Project,Instrument_broad,Economic instrument,Other
+RAG only,88,Brazil,Floresta+ Amazon Project,Target_type,,CDR
+RAG only,88,Brazil,Floresta+ Amazon Project,Target_binding,,Yes
+RAG only,88,Brazil,Floresta+ Amazon Project,Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,88,Brazil,Floresta+ Amazon Project,Specific_method,"Afforestation, reforestation, forest management",CO₂ geological storage; CO₂ transport
+RAG only,88,Brazil,Floresta+ Amazon Project,Instrument_type,operating_subsidy,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_loan; public_procurement
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Target_type,,CDR
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Target_binding,,No
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Broad_method,Novel CDR,Enabling infrastructure
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Specific_method,Enhanced weathering,CO₂ geological storage; CO₂ transport
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Instrument_type,regulatory_safeguard; mrv_standard,target; mrv_standard; regulatory_safeguard
+RAG only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Years_amended,2016,
+RAG only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Target_binding,No,Yes
+RAG only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Multiple
+RAG only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Instrument_type,target,target; mrv_standard
+RAG only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Target_binding,No,Yes
+RAG only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration",Multiple
+RAG only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Instrument_type,target,target; mrv_standard
+RAG only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Target_type,Emissions,CDR; Emissions
+RAG only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Target_binding,No,Yes
+RAG only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Value_chain_focus,Demand,Supply
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Instrument_broad,Regulatory instrument,Economic instrument
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Target_type,,Emissions
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Target_binding,,Yes
+RAG only,105,Canada,Output-Based Pricing System (OBPS),compliance_market_type,limited_share,fully_integrated
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; target
+RAG only,105,Canada,Output-Based Pricing System (OBPS),Years_amended,2023,
+RAG only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_type,,Emissions
+RAG only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_binding,,Yes
+RAG only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Broad_method,Conventional CDR,Multiple
+RAG only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Specific_method,"Afforestation, reforestation, forest management; Durable wood products","Afforestation, reforestation, forest management; Carbon capture and storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport"
+RAG only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Instrument_broad,Regulatory instrument,Other
+RAG only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Target_binding,No,Yes
+RAG only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands"
+RAG only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Instrument_type,target,target; crediting_mechanism
+RAG only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Years_amended,2017; 2021,
+RAG only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_type,Emissions,CDR
+RAG only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_binding,No,Yes
+RAG only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Instrument_type,target,target; mrv_standard
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Instrument_broad,Information instrument,Other
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Target_type,,CDR
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Target_binding,,No
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Specific_method,"Afforestation, reforestation, forest management",CO₂ geological storage; CO₂ transport
+RAG only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Years_amended,2020,
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Instrument_broad,Regulatory instrument,Other
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Target_type,Emissions,CDR
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Target_binding,No,Yes
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Broad_method,Multiple,Enabling infrastructure
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,133,France,EU Nationally Determined Contribution 2035 [France],Instrument_broad,Regulatory instrument,Other
+RAG only,133,France,EU Nationally Determined Contribution 2035 [France],Target_type,Emissions,CDR
+RAG only,133,France,EU Nationally Determined Contribution 2035 [France],Target_binding,No,Yes
+RAG only,133,France,EU Nationally Determined Contribution 2035 [France],Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Carbon capture and utilization and storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking"
+RAG only,133,France,EU Nationally Determined Contribution 2035 [France],Instrument_type,target,target; crediting_mechanism; compliance_market_integration; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_loan; public_procurement
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_broad,Economic instrument,Regulatory instrument
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_type,,CDR
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_binding,,Yes
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Specific_method,"Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management"
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_type,capital_subsidy; operating_subsidy,target; crediting_mechanism
+RAG only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Years_amended,2025,
+RAG only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_type,Emissions,CDR; CO₂ storage
+RAG only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_binding,No,Yes
+RAG only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Broad_method,Multiple,Enabling infrastructure
+RAG only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management"
+RAG only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Instrument_type,target; Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d Funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Target_type,Emissions,CDR
+RAG only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Conventional CDR,Conventional CDR; Novel CDR
+RAG only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS)"
+RAG only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Instrument_type,target,target; mrv_standard
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Instrument_broad,Other,Regulatory instrument
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Target_type,,CDR
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Target_binding,,Yes
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Broad_method,Conventional CDR,Conventional CDR; Enabling infrastructure
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG only,142,Indonesia,REDD+ National Strategy 2021–2030,Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_procurement
+RAG only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Target_type,Emissions,CDR
+RAG only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Specific_method,"Afforestation, reforestation, forest management; Agroforestry",CO₂ geological storage; CO₂ transport
+RAG only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Years_amended,2022,
+RAG only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_type,Emissions,CDR
+RAG only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_binding,No,Yes
+RAG only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Bioenergy with carbon capture and storage (BECCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Instrument_broad,Regulatory instrument,Other
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Target_type,Emissions,CDR
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Target_binding,No,Yes
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Broad_method,Conventional CDR,Enabling infrastructure; Multiple
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Instrument_broad,Regulatory instrument,Other
+RAG only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+RAG only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Instrument_broad,Regulatory instrument,Other
+RAG only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Target_binding,No,Yes
+RAG only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Broad_method,Multiple,Enabling infrastructure
+RAG only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Specific_method,Multiple,CO₂ geological storage; CO₂ transport
+RAG only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Instrument_type,target,target; mrv_standard
+RAG only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Instrument_broad,Regulatory instrument,Other
+RAG only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Target_type,Emissions,CDR; Emissions
+RAG only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Target_binding,No,Yes
+RAG only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Biochar soil amendment; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Instrument_type,target,target; crediting_mechanism; compliance_market_integration
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Instrument_broad,Regulatory instrument,Other
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Target_type,Emissions,CDR; Emissions
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Target_binding,No,Yes
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Multiple","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Biomass burial; Biochar soil amendment; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Instrument_broad,Regulatory instrument,Other
+RAG only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Target_binding,No,Yes
+RAG only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Multiple","Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Instrument_type,target,target; mrv_standard
+RAG only,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG only,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Instrument_type,target,target; mrv_standard
+RAG only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Broad_method,Conventional CDR,Conventional CDR; Enabling infrastructure
+RAG only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; CO₂ geological storage"
+RAG only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Target_type,Emissions,CDR
+RAG only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Target_binding,No,Yes
+RAG only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Broad_method,Conventional CDR,Multiple
+RAG only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking"
+RAG only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_loan; public_procurement
+RAG only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Target_type,Emissions,CDR
+RAG only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Target_binding,No,Yes
+RAG only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Broad_method,Conventional CDR,Enabling infrastructure; Multiple
+RAG only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Target_type,Emissions,CDR
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Target_binding,No,Yes
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Broad_method,Conventional CDR,Conventional CDR; Enabling infrastructure
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; CO₂ geological storage; CO₂ transport"
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_procurement
+RAG only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Years_amended,,2025
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Value_chain_focus,Supply,Cross-cutting
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Target_type,,CDR
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Target_binding,,No
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Specific_method,Soil carbon sequestration in croplands & grasslands,Multiple
+RAG only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Instrument_type,Other,target; mrv_standard
+RAG only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Instrument_broad,Regulatory instrument,Other
+RAG only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Target_type,Emissions,CDR
+RAG only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Instrument_broad,Regulatory instrument,Other
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_type,Emissions,CDR
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Value_chain_focus,Supply,Cross-cutting
+RAG only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Target_type,,Emissions
+RAG only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Target_binding,,No
+RAG only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Broad_method,Conventional CDR,Multiple
+RAG only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d Funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Value_chain_focus,Supply,Cross-cutting
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Target_type,,CDR
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Target_binding,,No
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Agroforestry"
+RAG only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Instrument_broad,Information instrument,Other
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Target_type,,CDR
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Target_binding,,No
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",CO₂ geological storage; CO₂ transport
+RAG only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Target_type,,CDR
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Target_binding,,Yes
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,compliance_market_type,separate_track,fully_integrated
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Broad_method,Novel CDR,Multiple
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Specific_method,Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS),"CO₂ geological storage; CO₂ transport; Afforestation, reforestation, forest management; Biomass burial; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)"
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; target; mrv_standard; regulatory_safeguard
+RAG only,225,United Kingdom,UK Emissions Trading Scheme,Years_amended,2025,
+RAG only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Instrument_broad,Regulatory instrument,Other
+RAG only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Target_binding,No,Yes
+RAG only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; CO₂ geological storage; CO₂ transport"
+RAG only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG only,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration",Multiple
+RAG only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Instrument_broad,Regulatory instrument,Other
+RAG only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Target_binding,No,Yes
+RAG only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Broad_method,Conventional CDR,Enabling infrastructure; Multiple
+RAG only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Instrument_type,target,target; mrv_standard
+RAG only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Instrument_broad,Regulatory instrument,Other
+RAG only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Target_binding,No,Yes
+RAG only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Broad_method,Conventional CDR,Multiple
+RAG only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Bioenergy with carbon capture and storage (BECCS)"
+RAG only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Target_type,Emissions,CDR
+RAG only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Target_binding,No,Yes
+RAG only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Durable wood products; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)"
+RAG only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Value_chain_focus,Cross-cutting,Supply
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Target_type,CDR,CDR; CDR
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Target_binding,No,Yes
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Specific_method,"Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Enhanced weathering; Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Direct Air Capture with Storage (DACS); Soil Carbon Sequestration; Biomass Carbon Removal and Storage (BiCRS); Enhanced Mineralization; Marine (Ocean-Based) CDR; Afforestation/Reforestation
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d Funding; operating_subsidy; public_loan; public_procurement
+RAG only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Years_amended,2025,
+RAG only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Target_type,,Emissions
+RAG only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Target_binding,,No
+RAG only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Agroforestry",CO₂ geological storage; CO₂ transport
+RAG only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,265,United States,Plan to Conserve Global Forests,Target_type,,CDR
+RAG only,265,United States,Plan to Conserve Global Forests,Target_binding,,Yes
+RAG only,265,United States,Plan to Conserve Global Forests,Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,265,United States,Plan to Conserve Global Forests,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Durable wood products","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,265,United States,Plan to Conserve Global Forests,Instrument_type,Other,target; crediting_mechanism; compliance_market_integration; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Instrument_broad,Regulatory instrument,Other
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Target_type,Emissions,CDR; Emissions
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Target_binding,No,Yes
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Broad_method,Conventional CDR,Multiple
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,268,China,China's Updated Nationally Determined Contribution (2021),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Value_chain_focus,Supply,Cross-cutting
+RAG only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Target_binding,No,Yes
+RAG only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Instrument_type,target,target; mrv_standard
+RAG only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_type,,CDR
+RAG only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_binding,,Yes
+RAG only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Instrument_type,Other,target
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Policy_scope,Instrument,Framework
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Instrument_broad,Regulatory instrument,Other
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Specific_method,Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management"
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Instrument_type,regulatory_safeguard,mrv_standard; regulatory_safeguard
+RAG only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Years_amended,2002; 2009; 2013; 2021,2002
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Policy_scope,Instrument,Framework
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Value_chain_focus,Supply,Cross-cutting
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_broad,Economic instrument,Other
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Target_type,,CDR
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Target_binding,,Yes
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_type,capital_subsidy; operating_subsidy; regulatory_safeguard,target; mrv_standard
+RAG only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Target_type,,CDR
+RAG only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Target_binding,,No
+RAG only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",CO₂ geological storage; CO₂ transport
+RAG only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Policy_scope,Instrument,Framework
+RAG only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Instrument_broad,Information instrument,Other
+RAG only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Target_type,,CDR
+RAG only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Target_binding,,No
+RAG only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Instrument_broad,Regulatory instrument,Other
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Target_type,Emissions,CDR
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Target_binding,No,Yes
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Broad_method,Multiple,Enabling infrastructure
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+RAG only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Instrument_broad,Regulatory instrument,Other
+RAG only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_type,Emissions,CDR; Emissions
+RAG only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_binding,No,Yes
+RAG only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Biochar soil amendment; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Instrument_type,target,target; crediting_mechanism; compliance_market_integration
+RAG only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Instrument_broad,Other,Regulatory instrument
+RAG only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Target_binding,No,Yes
+RAG only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_broad,Other,Regulatory instrument
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Target_type,,CDR
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Target_binding,,Yes
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Broad_method,Novel CDR; Enabling infrastructure,Conventional CDR
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Specific_method,CO₂ geological storage; CO₂ transport; Bioenergy with carbon capture and storage (BECCS),Carbon Capture and Storage (CCS); Carbon Capture and Utilization (CCU)
+RAG only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_type,Other,target; crediting_mechanism; regulatory_safeguard
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Value_chain_focus,Cross-cutting,Supply
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Target_type,,CO₂ storage
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Target_binding,,Yes
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Broad_method,Novel CDR; Enabling infrastructure,Conventional CDR
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Instrument_type,regulatory_safeguard; mrv_standard,target; compliance_market_integration
+RAG only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Years_amended,2025,2021; 2025
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Policy_scope,Instrument,Framework
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Target_type,,CO₂ storage
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Target_binding,,Yes
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Broad_method,Novel CDR,Enabling infrastructure
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Specific_method,Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking,CO₂ geological storage
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Instrument_type,regulatory_safeguard,target; mrv_standard; regulatory_safeguard
+RAG only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Years_amended,2026,1998; 2026
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Policy_scope,Instrument,
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Value_chain_focus,Demand,
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_broad,Economic instrument,
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Specific_method,CO₂ geological storage,
+RAG only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_type,public_procurement,
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Value_chain_focus,Demand,Supply
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Instrument_broad,Economic instrument,Regulatory instrument
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Target_type,,CDR
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Target_binding,,No
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,Multiple
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Specific_method,CO₂ geological storage; Multiple,CO₂ geological storage; CO₂ transport
+RAG only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Instrument_type,public_procurement,public_procurement; operating_subsidy
+RAG only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Instrument_broad,Regulatory instrument,Other
+RAG only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Target_type,Emissions,CDR
+RAG only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Conventional CDR,Multiple
+RAG only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Instrument_type,target,target; mrv_standard
+RAG only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Target_type,Emissions,CDR
+RAG only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Target_binding,No,Yes
+RAG only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Broad_method,Conventional CDR,Enabling infrastructure
+RAG only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Specific_method,"Afforestation, reforestation, forest management",CO₂ geological storage; CO₂ transport
+RAG only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Instrument_type,target,target; mrv_standard
+RAG only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Instrument_broad,Regulatory instrument,Other
+RAG only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Target_binding,No,Yes
+RAG only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Broad_method,Conventional CDR,Enabling infrastructure; Multiple
+RAG only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_type,,CDR
+RAG only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_binding,,Yes
+RAG only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Broad_method,Conventional CDR,Enabling infrastructure; Multiple
+RAG only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement
+RAG only,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Target_type,Emissions,CDR
+RAG only,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+RAG only,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Instrument_broad,Regulatory instrument,Other
+RAG only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Target_type,Emissions,CDR
+RAG only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Target_binding,No,Yes
+RAG only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+RAG only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Instrument_type,target,target; mrv_standard
+RAG only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Target_type,Emissions,CDR
+RAG only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Target_binding,No,Yes
+RAG only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+RAG only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_type,Emissions,CDR
+RAG only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_binding,No,Yes
+RAG only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Broad_method,Multiple,Enabling infrastructure; Multiple
+RAG only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; CO₂ geological storage; CO₂ transport; Multiple"
+RAG only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Instrument_type,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Value_chain_focus,Demand,Supply
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Instrument_broad,Regulatory instrument,Economic instrument
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,compliance_market_type,limited_share,
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Broad_method,Multiple,Conventional CDR
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Specific_method,Multiple,"Afforestation, reforestation, forest management"
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Instrument_type,mrv_standard; regulatory_safeguard; compliance_market_integration,crediting_mechanism; operating_subsidy
+few-shot only,5,Australia,Carbon Credits (Carbon Farming Initiative) Act 2011,Years_amended,2014; 2023,2012; 2018; 2022
+few-shot only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Target_binding,No,Yes
+few-shot only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Broad_method,Multiple,Conventional CDR
+few-shot only,60,European Union,EU Updated Nationally Determined Contribution (Paris Agreement),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,61,European Union,EU Nationally Determined Contribution 2035,Target_binding,No,Yes
+few-shot only,64,Argentina,First Nationally Determined Contribution (NDC),Target_binding,No,Yes
+few-shot only,64,Argentina,First Nationally Determined Contribution (NDC),Broad_method,Multiple,Conventional CDR
+few-shot only,64,Argentina,First Nationally Determined Contribution (NDC),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; CO₂ geological storage; CO₂ transport; Multiple"
+few-shot only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Broad_method,Conventional CDR,Enabling infrastructure
+few-shot only,68,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Specific_method,"Afforestation, reforestation, forest management","Research, development, and innovation"
+few-shot only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_broad,Information instrument,Other
+few-shot only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_type,,CDR
+few-shot only,71,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_binding,,No
+few-shot only,73,Argentina,National Forest Extension Programme (ProNEFor),Policy_scope,Instrument,Framework
+few-shot only,73,Argentina,National Forest Extension Programme (ProNEFor),Value_chain_focus,Supply,Cross-cutting
+few-shot only,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_broad,Economic instrument,Other
+few-shot only,73,Argentina,National Forest Extension Programme (ProNEFor),Instrument_type,operating_subsidy,Other
+few-shot only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_broad,Information instrument,Other
+few-shot only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Target_binding,No,Yes
+few-shot only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)",Multiple
+few-shot only,76,Australia,Long-Term Emissions Reduction Plan (Australia's Long-Term Strategy),Instrument_type,target,Other
+few-shot only,85,Brazil,National Fertilizer Plan (2022–2050),Value_chain_focus,Supply,Cross-cutting
+few-shot only,85,Brazil,National Fertilizer Plan (2022–2050),Instrument_broad,Other,Regulatory instrument
+few-shot only,85,Brazil,National Fertilizer Plan (2022–2050),Broad_method,Novel CDR,Enabling infrastructure
+few-shot only,85,Brazil,National Fertilizer Plan (2022–2050),Specific_method,Enhanced weathering,Multiple
+few-shot only,85,Brazil,National Fertilizer Plan (2022–2050),Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard
+few-shot only,88,Brazil,Floresta+ Amazon Project,Policy_scope,Instrument,Framework
+few-shot only,88,Brazil,Floresta+ Amazon Project,Value_chain_focus,Supply,Cross-cutting
+few-shot only,88,Brazil,Floresta+ Amazon Project,Instrument_broad,Economic instrument,Regulatory instrument
+few-shot only,88,Brazil,Floresta+ Amazon Project,Target_type,,Emissions
+few-shot only,88,Brazil,Floresta+ Amazon Project,Target_binding,,Yes
+few-shot only,88,Brazil,Floresta+ Amazon Project,Instrument_type,operating_subsidy,target; mrv_standard
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Policy_scope,Instrument,Other
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Value_chain_focus,Supply,Cross-cutting
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Instrument_broad,Regulatory instrument,Information instrument
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Broad_method,Novel CDR,Enabling infrastructure
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Specific_method,Enhanced weathering,CO₂ geological storage; CO₂ transport
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Instrument_type,regulatory_safeguard; mrv_standard,Other
+few-shot only,92,Brazil,Remineralizer Law (Law No. 12.890/2013),Years_amended,2016,
+few-shot only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Target_binding,No,Yes
+few-shot only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Broad_method,Multiple,Conventional CDR
+few-shot only,98,Brazil,Brazil's Nationally Determined Contribution – First NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Multiple
+few-shot only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Target_binding,No,Yes
+few-shot only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Broad_method,Multiple,Conventional CDR
+few-shot only,99,Brazil,Brazil's Nationally Determined Contribution – 2020 Update,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management"
+few-shot only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Broad_method,Multiple,Conventional CDR
+few-shot only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,101,Brazil,Brazil's Nationally Determined Contribution – Second NDC,Instrument_type,target,target; mrv_standard
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Value_chain_focus,Demand,Supply
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Instrument_broad,Regulatory instrument,Economic instrument
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),compliance_market_type,limited_share,fully_integrated
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Broad_method,Multiple,Enabling infrastructure
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Specific_method,Multiple,CO₂ geological storage; CO₂ transport
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; crediting_mechanism
+few-shot only,105,Canada,Output-Based Pricing System (OBPS),Years_amended,2023,
+few-shot only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Instrument_broad,Other,Regulatory instrument
+few-shot only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_type,,Emissions
+few-shot only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Target_binding,,Yes
+few-shot only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Specific_method,"Afforestation, reforestation, forest management; Durable wood products","Afforestation, reforestation, forest management"
+few-shot only,112,Canada,Mid-Century Long-Term Low Greenhouse Gas Development Strategy,Instrument_type,Other,target
+few-shot only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Target_binding,No,Yes
+few-shot only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Broad_method,Multiple,Conventional CDR
+few-shot only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,115,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Years_amended,2017; 2021,
+few-shot only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_binding,No,Yes
+few-shot only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Broad_method,Multiple,Conventional CDR
+few-shot only,116,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Instrument_broad,Information instrument,Other
+few-shot only,129,France,National Forestry Accounting Plan (Plan comptable forestier national),Years_amended,2020,
+few-shot only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Target_binding,No,Yes
+few-shot only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Broad_method,Multiple,Conventional CDR
+few-shot only,131,France,EU Updated Nationally Determined Contribution (2020) [France],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,133,France,EU Nationally Determined Contribution 2035 [France],Target_binding,No,Yes
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Value_chain_focus,Supply,Cross-cutting
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_broad,Economic instrument,Regulatory instrument
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_type,,CDR
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Target_binding,,Yes
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Specific_method,"Afforestation, reforestation, forest management; Agroforestry; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management"
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Instrument_type,capital_subsidy; operating_subsidy,target
+few-shot only,134,India,National Mission for a Green India (Green India Mission) – Revised Mission Document,Years_amended,2025,
+few-shot only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_type,Emissions,
+few-shot only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Target_binding,No,
+few-shot only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Broad_method,Multiple,Conventional CDR
+few-shot only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Specific_method,"Afforestation, reforestation, forest management; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management"
+few-shot only,137,India,India's Long-Term Low-Carbon Development Strategy (LT-LEDS),Instrument_type,target; Other,Other
+few-shot only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Target_type,Emissions,CDR
+few-shot only,139,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+few-shot only,142,Indonesia,REDD+ National Strategy 2021–2030,Target_type,,CDR
+few-shot only,142,Indonesia,REDD+ National Strategy 2021–2030,Target_binding,,Yes
+few-shot only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Target_type,Emissions,
+few-shot only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Target_binding,No,
+few-shot only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Specific_method,"Afforestation, reforestation, forest management; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Instrument_type,target,Other
+few-shot only,144,Indonesia,UNCCD Land Degradation Neutrality National Report 2022,Years_amended,2022,
+few-shot only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Instrument_broad,Other,Regulatory instrument
+few-shot only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_type,Emissions,CDR
+few-shot only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Target_binding,No,Yes
+few-shot only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Broad_method,Multiple,Conventional CDR
+few-shot only,150,Indonesia,Indonesia Long-Term Strategy for Low Carbon and Climate Resilience 2050 (LTS-LCCR 2050),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Bioenergy with carbon capture and storage (BECCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Target_binding,No,Yes
+few-shot only,152,Indonesia,Indonesia First Nationally Determined Contribution (2016),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+few-shot only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Target_type,Emissions,Emissions; CO₂ storage
+few-shot only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+few-shot only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Broad_method,Multiple,Conventional CDR; Enabling infrastructure
+few-shot only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; CO₂ geological storage"
+few-shot only,155,Indonesia,Indonesia Second Nationally Determined Contribution (2025),Instrument_type,target,target; mrv_standard; regulatory_safeguard
+few-shot only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Target_binding,No,Yes
+few-shot only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Broad_method,Multiple,Conventional CDR
+few-shot only,165,Italy,EU Updated Nationally Determined Contribution (2020) [Italy],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,167,Italy,EU Nationally Determined Contribution 2035 [Italy],Target_binding,No,Yes
+few-shot only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Target_type,Emissions,CDR
+few-shot only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Broad_method,Multiple,Conventional CDR
+few-shot only,175,Japan,"Plan for Global Warming Countermeasures (地球温暖化対策計画, 2025 edition)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Multiple","Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands"
+few-shot only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Target_binding,No,Yes
+few-shot only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Broad_method,Multiple,Conventional CDR
+few-shot only,182,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Multiple","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+few-shot only,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Multiple,Conventional CDR
+few-shot only,188,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands"
+few-shot only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Target_binding,No,Yes
+few-shot only,189,Republic of Korea,Republic of Korea's Enhanced Update of its First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Target_binding,No,Yes
+few-shot only,190,Republic of Korea,"Republic of Korea's 2035 Nationally Determined Contribution (Second NDC, 2025)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Target_type,Emissions,CDR
+few-shot only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Target_binding,No,Yes
+few-shot only,199,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Multiple"
+few-shot only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Target_binding,No,Yes
+few-shot only,200,Mexico,"Mexico's Contribución Determinada a Nivel Nacional 3.0 (NDC 3.0, 2025)",Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Instrument_broad,Other,Regulatory instrument
+few-shot only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Target_type,,CDR
+few-shot only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Target_binding,,No
+few-shot only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Specific_method,Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+few-shot only,203,Saudi Arabia,Strategy and National Plan for Pastures (to 2033),Instrument_type,Other,target; mrv_standard
+few-shot only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Target_type,Emissions,CDR
+few-shot only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Target_binding,No,Yes
+few-shot only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Broad_method,Multiple,Conventional CDR
+few-shot only,206,Saudi Arabia,Saudi Arabia Updated First Nationally Determined Contribution (2021),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Mineral products (e.g. CO₂-cured concrete, aggregates); Biomass burial; Enhanced weathering; Bio-oil storage; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking"
+few-shot only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_type,Emissions,CDR
+few-shot only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_binding,No,Yes
+few-shot only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Broad_method,Multiple,Conventional CDR
+few-shot only,207,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Specific_method,"Afforestation, reforestation, forest management; CO₂ geological storage","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,208,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Value_chain_focus,Supply,Cross-cutting
+few-shot only,209,South Africa,Sustainable Forest Development in South Africa (White Paper),Value_chain_focus,Supply,Cross-cutting
+few-shot only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Instrument_broad,Information instrument,Regulatory instrument
+few-shot only,211,South Africa,National Climate Change Adaptation Strategy (NCCAS),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,225,United Kingdom,UK Emissions Trading Scheme,compliance_market_type,separate_track,fully_integrated
+few-shot only,225,United Kingdom,UK Emissions Trading Scheme,Broad_method,Novel CDR,Enabling infrastructure
+few-shot only,225,United Kingdom,UK Emissions Trading Scheme,Specific_method,Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS),CO₂ geological storage; CO₂ transport
+few-shot only,225,United Kingdom,UK Emissions Trading Scheme,Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; crediting_mechanism
+few-shot only,225,United Kingdom,UK Emissions Trading Scheme,Years_amended,2025,
+few-shot only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Target_binding,No,Yes
+few-shot only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Broad_method,Multiple,Conventional CDR
+few-shot only,247,United Kingdom,UK Nationally Determined Contribution – Second NDC (2025) – 81% by 2035,Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+few-shot only,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Broad_method,Multiple,Conventional CDR
+few-shot only,248,United States,"United States Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management"
+few-shot only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Target_binding,No,Yes
+few-shot only,249,United States,United States Nationally Determined Contribution (2021) – 50–52% by 2030,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+few-shot only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Target_binding,No,Yes
+few-shot only,250,United States,The United States of America Nationally Determined Contribution (2024) – 61–66% by 2035,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Agroforestry","Afforestation, reforestation, forest management"
+few-shot only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Instrument_broad,Other,Regulatory instrument
+few-shot only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Target_type,Emissions,CDR
+few-shot only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Target_binding,No,Yes
+few-shot only,251,United States,The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration; Durable wood products; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Direct air capture with geological storage (DACCS); Direct ocean carbon capture and storage"
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Policy_scope,Framework,Instrument
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Value_chain_focus,Cross-cutting,Supply
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_broad,Other,Economic instrument
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Specific_method,"Direct air capture with geological storage (DACCS); Bioenergy with carbon capture and storage (BECCS); Enhanced weathering; Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking; Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Direct air capture with storage (DACS); Soil carbon sequestration; Biomass carbon removal and storage (BiCRS); Enhanced mineralization; Marine (Ocean-based) CDR; Afforestation/reforestation
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_type,target,rd_d_funding; operating_subsidy
+few-shot only,252,United States,Carbon Negative Shot (DOE Energy Earthshots),Years_amended,2025,
+few-shot only,264,United States,"National Fish, Wildlife and Plants Climate Adaptation Strategy",Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Agroforestry","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+few-shot only,265,United States,Plan to Conserve Global Forests,Value_chain_focus,Cross-cutting,Supply
+few-shot only,265,United States,Plan to Conserve Global Forests,Target_type,,CDR
+few-shot only,265,United States,Plan to Conserve Global Forests,Target_binding,,Yes
+few-shot only,265,United States,Plan to Conserve Global Forests,Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Durable wood products","Afforestation, reforestation, forest management"
+few-shot only,268,China,China's Updated Nationally Determined Contribution (2021),Target_type,Emissions,Emissions; CO₂ storage
+few-shot only,268,China,China's Updated Nationally Determined Contribution (2021),Target_binding,No,Yes
+few-shot only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Value_chain_focus,Supply,Cross-cutting
+few-shot only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Instrument_broad,Other,Regulatory instrument
+few-shot only,271,China,"14th Five-Year National Reserve Forest Development Implementation Plan [""十四五""国家储备林建设实施方案]",Target_binding,No,Yes
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Instrument_broad,Other,Regulatory instrument
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_type,,CDR
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Target_binding,,No
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Broad_method,Multiple,Conventional CDR
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,273,China,Outline of the 14th Five-Year Plan for Economic and Social Development and Long-Range Objectives Through 2035 [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要],Instrument_type,Other,target
+few-shot only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Policy_scope,Instrument,Framework
+few-shot only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Specific_method,Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management"
+few-shot only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Instrument_type,regulatory_safeguard,regulatory_safeguard; mrv_standard
+few-shot only,276,China,Grassland Law of the People's Republic of China [中华人民共和国草原法],Years_amended,2002; 2009; 2013; 2021,2002
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Policy_scope,Instrument,Framework
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Value_chain_focus,Supply,Cross-cutting
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_broad,Economic instrument,Regulatory instrument
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Target_type,,Emissions
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Target_binding,,No
+few-shot only,283,China,Natural Forest Protection Program (NFPP) [天然林保护工程],Instrument_type,capital_subsidy; operating_subsidy; regulatory_safeguard,regulatory_safeguard; mrv_standard
+few-shot only,284,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Specific_method,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands"
+few-shot only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Value_chain_focus,Cross-cutting,Supply
+few-shot only,288,China,Climate-smart Agriculture Technical Specification for Wheat–Rice Production (NY/T 4298-2023),Instrument_type,mrv_standard,Other
+few-shot only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Target_binding,No,Yes
+few-shot only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Broad_method,Multiple,Conventional CDR
+few-shot only,290,Germany,EU Updated Nationally Determined Contribution (2020) [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_binding,No,Yes
+few-shot only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); Multiple"
+few-shot only,292,Germany,EU Nationally Determined Contribution 2035 [Germany],Instrument_type,target,target; mrv_standard
+few-shot only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Target_type,CDR,
+few-shot only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Target_binding,No,
+few-shot only,294,Germany,Long-Term Strategy on Negative Emissions – Key Points (BMWK Eckpunkte),Specific_method,Multiple,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS); CO₂ geological storage; CO₂ transport; Multiple"
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Policy_scope,Framework,Instrument
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Value_chain_focus,Cross-cutting,Supply
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_broad,Other,Regulatory instrument
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Specific_method,CO₂ geological storage; CO₂ transport; Bioenergy with carbon capture and storage (BECCS),CO₂ geological storage; CO₂ transport
+few-shot only,295,Germany,Carbon Management Strategy – Key Points (BMWK Eckpunkte),Instrument_type,Other,regulatory_safeguard; mrv_standard
+few-shot only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+few-shot only,296,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Years_amended,2025,2012; 2015; 2021; 2025
+few-shot only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Value_chain_focus,Cross-cutting,Supply
+few-shot only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Specific_method,Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies; Ocean fertilisation; Biomass sinking,Direct ocean carbon capture and storage; Alkalinity enhancement of water bodies
+few-shot only,297,Germany,High Seas Dumping Act (Hohe-See-Einbringungs-Gesetz),Instrument_type,regulatory_safeguard,regulatory_safeguard; mrv_standard
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Policy_scope,Instrument,
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Value_chain_focus,Demand,
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_broad,Economic instrument,
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Specific_method,CO₂ geological storage,
+few-shot only,305,Germany,Carbon Contracts for Difference for Industry – Round 1 (Klimaschutzverträge),Instrument_type,public_procurement,
+few-shot only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Value_chain_focus,Demand,Supply
+few-shot only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Broad_method,Novel CDR; Enabling infrastructure,Enabling infrastructure
+few-shot only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Specific_method,CO₂ geological storage; Multiple,CO₂ geological storage; CO₂ transport
+few-shot only,306,Germany,Carbon Contracts for Difference – Guideline (Förderrichtlinie Klimaschutzverträge),Instrument_type,public_procurement,capital_subsidy; operating_subsidy
+few-shot only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+few-shot only,311,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+few-shot only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Target_binding,No,Yes
+few-shot only,312,Russia,Russia Nationally Determined Contribution 2020–2030,Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Target_binding,No,Yes
+few-shot only,313,Russia,Russia Second Nationally Determined Contribution (2035 NDC),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_type,,Emissions
+few-shot only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Target_binding,,Yes
+few-shot only,315,Russia,Strategy of Socio-Economic Development with Low GHG Emissions to 2050,Broad_method,Conventional CDR,Multiple
+few-shot only,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes
+few-shot only,321,Turkey,"Turkey's Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+few-shot only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Target_binding,No,Yes
+few-shot only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Broad_method,Multiple,Conventional CDR
+few-shot only,322,Turkey,Turkey's Updated First Nationally Determined Contribution (2021/2023),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands","Afforestation, reforestation, forest management"
+few-shot only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Target_binding,No,Yes
+few-shot only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Broad_method,Multiple,Conventional CDR
+few-shot only,323,Turkey,Turkey's Second Nationally Determined Contribution (2025 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_type,Emissions,
+few-shot only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Target_binding,No,
+few-shot only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Broad_method,Multiple,Conventional CDR
+few-shot only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Bioenergy with carbon capture and storage (BECCS); Direct air capture with geological storage (DACCS)","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration"
+few-shot only,324,Turkey,Turkey Long-Term Climate Strategy / Net Zero 2053 Vision,Instrument_type,target,Other

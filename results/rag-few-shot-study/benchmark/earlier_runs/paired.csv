@@ -1,0 +1,5 @@
+﻿run,reference,core_change,ci_low,ci_high,Policy_scope_fixed,Policy_scope_broken,Value_chain_focus_fixed,Value_chain_focus_broken,Instrument_broad_fixed,Instrument_broad_broken,Target_type_fixed,Target_type_broken,Target_binding_fixed,Target_binding_broken,compliance_market_type_fixed,compliance_market_type_broken,Broad_method_fixed,Broad_method_broken,Specific_method_fixed,Specific_method_broken,Instrument_type_fixed,Instrument_type_broken,Years_amended_fixed,Years_amended_broken,core_fixed,core_broken
+RAG + few-shot,RAG + few-shot + rules,-0.02688172043010753,-0.053763440860215055,-0.0053763440860215075,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,5,0,0,0,5
+saved RAG2 + rules,RAG + few-shot + rules,-0.037634408602150546,-0.13440860215053765,0.04838709677419354,1,2,3,2,3,1,0,7,0,12,0,0,5,10,2,2,1,5,1,0,15,22
+saved three-shot,RAG + few-shot + rules,-0.048387096774193554,-0.12903225806451613,0.02688172043010752,0,5,3,9,0,5,2,2,1,1,0,0,7,4,9,2,0,3,2,0,19,28
+saved v1 baseline,RAG + few-shot + rules,-0.2903225806451613,-0.37634408602150543,-0.20967741935483872,0,6,4,19,2,4,0,24,0,10,0,1,4,12,1,2,0,22,1,1,11,65
