@@ -17,13 +17,22 @@ v2  v1 plus targeted coding clarifications for the four systematic errors that
     v2 also replaces the user-prompt header "Code this instrument" with
     "Code this policy", because calling every document an "instrument" pushes the
     model towards Policy_scope = Instrument.
+v3  The updated LLM-oriented codebook (Elina, December 2026, Draft v0.3) instead of the
+    original codebook text and the v2 clarifications: its decision rules replace both.
+    Built on instructions without the original codebook's definitions (general rules,
+    allowed values, JSON keys); see ``codebook_v3.py``. Same user-prompt header as v2.
 """
 
 from __future__ import annotations
 
 PROMPT_V1 = "v1"
 PROMPT_V2 = "v2"
-PROMPT_VERSIONS = [PROMPT_V1, PROMPT_V2]
+PROMPT_V3 = "v3"
+PROMPT_VERSIONS = [PROMPT_V1, PROMPT_V2, PROMPT_V3]
+# Versions whose base instructions must not contain the original codebook's prose and definitions.
+NEEDS_BARE_BASE = {PROMPT_V3}
+CODEBOOK_RULES_HEADING = "Codebook rules:"
+V3_HEADING = "Codebook (CDR policy classification codebook, LLM coding protocol, Draft v0.3). Follow it:"
 
 V2_HEADING = "Coding clarifications (follow these when the definitions above leave room):"
 
@@ -72,12 +81,19 @@ def instructions_for(version: str, base_instructions: str) -> str:
     if version == PROMPT_V2:
         rules = "\n".join(f"- {rule}" for rule in V2_RULES)
         return f"{base_instructions}\n\n{V2_HEADING}\n{rules}"
+    if version == PROMPT_V3:
+        from codebook_v3 import FIELD_NAME_NOTE, codebook_text
+
+        block = f"{V3_HEADING}\n\n{codebook_text()}\n\n{FIELD_NAME_NOTE}"
+        if CODEBOOK_RULES_HEADING in base_instructions:
+            return base_instructions.replace(CODEBOOK_RULES_HEADING, block, 1)
+        return f"{base_instructions}\n\n{block}"
     raise ValueError(f"unknown prompt version: {version}")
 
 
 def user_prompt_header(version: str, base_header: str) -> str:
     if version == PROMPT_V1:
         return base_header
-    if version == PROMPT_V2:
+    if version in (PROMPT_V2, PROMPT_V3):
         return V2_USER_PROMPT_HEADER
     raise ValueError(f"unknown prompt version: {version}")

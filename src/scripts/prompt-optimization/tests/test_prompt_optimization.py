@@ -34,6 +34,20 @@ def test_v1_is_unchanged_and_v2_appends_rules():
         instructions_for("v9", base)
 
 
+def test_v3_replaces_the_codebook_section_with_the_new_codebook():
+    base = "GENERAL RULES\n\nCodebook rules:\n\nVariables:\n- Policy_scope Allowed values only: Framework; Instrument.\n\nJSON keys: Policy_scope"
+    v3 = instructions_for("v3", base)
+    assert v3.startswith("GENERAL RULES")
+    assert "Codebook rules:" not in v3
+    assert "VC1. NDCs" in v3 and "C2: NDCs" in v3          # decision rules and consistency checks
+    assert "Permitted method labels" in v3
+    assert "Evidence standard" not in v3                  # evidence records are not our output
+    assert "Exact field names" not in v3
+    assert "compliance_market_type" in v3                 # field-name mapping note
+    assert v3.rstrip().endswith("JSON keys: Policy_scope")
+    assert "Code this policy" in user_prompt_header("v3", "Code this instrument")
+
+
 # ------------------------------------------------------------------- patterns
 def coding(scope="Framework", chain="Cross-cutting", broad="Other", types="target", target="Emissions"):
     return {"Policy_scope": scope, "Value_chain_focus": chain, "Instrument_broad": broad,
