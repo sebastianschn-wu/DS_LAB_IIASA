@@ -1,0 +1,61 @@
+﻿run,sheet_row,split,Jurisdiction,Document_full_title,field,expert,v2,v3,v3_matches_expert
+RAG + few-shot,61,test,European Union,EU Nationally Determined Contribution 2035,Value_chain_focus,Cross-cutting,Supply,Cross-cutting,yes
+RAG + few-shot,61,test,European Union,EU Nationally Determined Contribution 2035,Specific_method,Multiple,Carbon farming; Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",no
+RAG + few-shot,61,test,European Union,EU Nationally Determined Contribution 2035,Instrument_type,target,target,target; mrv_standard; regulatory_safeguard,no
+RAG + few-shot,61,test,European Union,EU Nationally Determined Contribution 2035,Target_type,Emissions,Emissions,CDR,no
+RAG + few-shot,68,test,Argentina,"Native Forest Research, Development and Innovation Program (PIDIBN)",Specific_method,"Afforestation, reforestation, forest management","Research, development, and innovation",Multiple,no
+RAG + few-shot,71,test,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Value_chain_focus,Cross-cutting,Cross-cutting,Supply,no
+RAG + few-shot,71,test,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",no
+RAG + few-shot,71,test,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Instrument_type,Other,target; compliance_market_integration,regulatory_safeguard; mrv_standard,no
+RAG + few-shot,71,test,Argentina,National Action Plan on Forests and Climate Change (PANByCC),Target_binding,,Yes,No,no
+RAG + few-shot,71,test,Argentina,National Action Plan on Forests and Climate Change (PANByCC),compliance_market_type,,not_eligible,,yes
+RAG + few-shot,85,test,Brazil,National Fertilizer Plan (2022–2050),Instrument_broad,Other,Other,Regulatory instrument,no
+RAG + few-shot,85,test,Brazil,National Fertilizer Plan (2022–2050),Broad_method,Novel CDR,Multiple,Enabling infrastructure,no
+RAG + few-shot,85,test,Brazil,National Fertilizer Plan (2022–2050),Specific_method,Enhanced weathering,Multiple,Soil carbon sequestration in croplands & grasslands,no
+RAG + few-shot,85,test,Brazil,National Fertilizer Plan (2022–2050),Instrument_type,Other,Other,regulatory_safeguard; mrv_standard,no
+RAG + few-shot,98,test,Brazil,Brazil's Nationally Determined Contribution – First NDC,Broad_method,Multiple,Multiple,Conventional CDR,no
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Value_chain_focus,Demand,Supply,Cross-cutting,no
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Broad_method,Multiple,Enabling infrastructure,Conventional CDR,no
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Specific_method,Multiple,CO₂ geological storage; CO₂ transport,Multiple,yes
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Instrument_type,compliance_market_integration; mrv_standard,compliance_market_integration; target,compliance_market_integration,no
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Target_type,,Emissions,,yes
+RAG + few-shot,105,test,Canada,Output-Based Pricing System (OBPS),Target_binding,,Yes,,yes
+RAG + few-shot,115,test,Canada,Canada's Nationally Determined Contribution – First NDC (2021 Enhanced),Instrument_type,target,target,target; mrv_standard; regulatory_safeguard; community_safeguard,no
+RAG + few-shot,116,test,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",yes
+RAG + few-shot,116,test,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Instrument_type,target,target,target; compliance_market_integration; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other,no
+RAG + few-shot,116,test,Canada,Canada's Nationally Determined Contribution – Enhanced First NDC (2021),Target_type,Emissions,Emissions; CDR,Emissions,yes
+RAG + few-shot,133,test,France,EU Nationally Determined Contribution 2035 [France],Value_chain_focus,Cross-cutting,Supply,Cross-cutting,yes
+RAG + few-shot,133,test,France,EU Nationally Determined Contribution 2035 [France],Specific_method,Multiple,Carbon farming; Soil carbon sequestration in croplands & grasslands,"Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",no
+RAG + few-shot,133,test,France,EU Nationally Determined Contribution 2035 [France],Instrument_type,target,target; mrv_standard,target; compliance_market_integration,no
+RAG + few-shot,133,test,France,EU Nationally Determined Contribution 2035 [France],Target_type,Emissions,Emissions,CDR,no
+RAG + few-shot,133,test,France,EU Nationally Determined Contribution 2035 [France],compliance_market_type,,,not_eligible,no
+RAG + few-shot,139,test,India,"India's Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes,No,yes
+RAG + few-shot,142,test,Indonesia,REDD+ National Strategy 2021–2030,Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_procurement,target; mrv_standard; regulatory_safeguard; public_loan,no
+RAG + few-shot,142,test,Indonesia,REDD+ National Strategy 2021–2030,Target_binding,,Yes,No,no
+RAG + few-shot,167,test,Italy,EU Nationally Determined Contribution 2035 [Italy],Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",no
+RAG + few-shot,167,test,Italy,EU Nationally Determined Contribution 2035 [Italy],Instrument_type,target,target,target; compliance_market_integration,no
+RAG + few-shot,167,test,Italy,EU Nationally Determined Contribution 2035 [Italy],Target_type,Emissions,Emissions,CDR,no
+RAG + few-shot,167,test,Italy,EU Nationally Determined Contribution 2035 [Italy],compliance_market_type,,,not_eligible,no
+RAG + few-shot,182,test,Japan,Japan's Nationally Determined Contribution 2025 (2035/2040 NDC),Specific_method,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Multiple","Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",no
+RAG + few-shot,188,test,Republic of Korea,"Republic of Korea – Intended Nationally Determined Contribution (INDC, 2015)",Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands",Multiple,yes
+RAG + few-shot,199,test,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Value_chain_focus,Cross-cutting,Supply,Cross-cutting,yes
+RAG + few-shot,199,test,Mexico,Mexico's Updated Nationally Determined Contribution (NDC Actualización 2022),Specific_method,"Afforestation, reforestation, forest management","Afforestation, reforestation, forest management","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration",no
+RAG + few-shot,207,test,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Instrument_type,target,target; mrv_standard,target; mrv_standard; regulatory_safeguard,no
+RAG + few-shot,207,test,Saudi Arabia,Saudi Arabia Second Nationally Determined Contribution (2025),Target_binding,No,Yes,No,yes
+RAG + few-shot,208,test,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Instrument_broad,Other,Other,Regulatory instrument,no
+RAG + few-shot,208,test,South Africa,Forestry 2030 Roadmap (Forestry Strategy 2009–2030),Instrument_type,Other,Other,target; mrv_standard; regulatory_safeguard; community_safeguard,no
+RAG + few-shot,252,test,United States,Carbon Negative Shot (DOE Energy Earthshots),Policy_scope,Framework,Instrument,Framework,yes
+RAG + few-shot,252,test,United States,Carbon Negative Shot (DOE Energy Earthshots),Value_chain_focus,Cross-cutting,Supply,Cross-cutting,yes
+RAG + few-shot,252,test,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_broad,Other,Economic instrument,Regulatory instrument; Economic instrument,no
+RAG + few-shot,252,test,United States,Carbon Negative Shot (DOE Energy Earthshots),Broad_method,Multiple,Multiple,Enabling infrastructure,no
+RAG + few-shot,252,test,United States,Carbon Negative Shot (DOE Energy Earthshots),Instrument_type,target,rd_d_funding; operating_subsidy,rd_d_funding; capital_subsidy; operating_subsidy; public_loan; public_procurement; Other,no
+RAG + few-shot,284,test,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Broad_method,Conventional CDR,Conventional CDR,Enabling infrastructure,no
+RAG + few-shot,284,test,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Instrument_type,Other,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; public_loan; public_procurement,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other,no
+RAG + few-shot,284,test,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Target_type,,CDR,,yes
+RAG + few-shot,284,test,China,China National Biodiversity Conservation Strategy and Action Plan (2011–2030) [中国生物多样性保护战略与行动计划],Target_binding,,No,,yes
+RAG + few-shot,292,test,Germany,EU Nationally Determined Contribution 2035 [Germany],Broad_method,Multiple,Conventional CDR,Conventional CDR; Enabling infrastructure,no
+RAG + few-shot,292,test,Germany,EU Nationally Determined Contribution 2035 [Germany],Specific_method,Multiple,"Afforestation, reforestation, forest management; Soil carbon sequestration in croplands & grasslands; Durable wood products; Biochar soil amendment","Afforestation, reforestation, forest management; Peatland and coastal wetland restoration; Soil carbon sequestration in croplands & grasslands",no
+RAG + few-shot,292,test,Germany,EU Nationally Determined Contribution 2035 [Germany],Instrument_type,target,target,target; mrv_standard; regulatory_safeguard; community_safeguard; rd_d_funding; capital_subsidy; operating_subsidy; tax_incentive; public_loan; public_procurement; Other; crediting_mechanism,no
+RAG + few-shot,292,test,Germany,EU Nationally Determined Contribution 2035 [Germany],Target_type,Emissions,Emissions,CDR,no
+RAG + few-shot,296,test,Germany,Carbon Dioxide Storage Act (Kohlendioxidspeicherungsgesetz – KSpG),Value_chain_focus,Cross-cutting,Cross-cutting,Supply,no
+RAG + few-shot,311,test,Russia,"Russia Intended Nationally Determined Contribution (INDC, 2015)",Target_binding,No,Yes,No,yes
