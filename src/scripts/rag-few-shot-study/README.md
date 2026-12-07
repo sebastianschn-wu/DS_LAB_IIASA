@@ -40,3 +40,26 @@ continued. Use the same options (`--model`, `--max-doc-tokens`, ...) for all thr
 - **No relevant text**: rows where RAG found nothing relevant (`relevant_tokens = 0`) are omitted in every run too.
 - **Earlier results** with the 6,000-token limit stay in `results/rag-few-shot-study/`.
 - **Control without RAG**: the baseline's keyword excerpt is not used because it also selects relevant passages.
+
+## Updated codebook (v3)
+
+Elina's LLM-oriented codebook (`src/resources/codebook_llm_v0.3.docx`, Draft v0.3) replaces the original codebook
+text and the v2 clarifications with `--prompt v3` (`prompt-optimization/codebook_v3.py`). It brings explicit
+decision rules (VC1–VC5), consistency checks (C1–C7) and worked examples, for example for NDCs and demand-side
+policies. The evidence-record output it describes is left out: the model still returns our JSON keys.
+Everything else stays as in the v2 runs (policies, examples, RAG, model, token budget). The v3 prompt is about
+1,300 tokens longer, so a few more long documents may hit the context limit; these rows are left out of the
+comparison in both versions.
+
+```bash
+python3 src/scripts/rag-few-shot-study/code-policies.script.py --prompt v3 --run combined   # RAG + few-shot
+python3 src/scripts/rag-few-shot-study/code-policies.script.py --prompt v3                  # all three runs
+python3 src/scripts/rag-few-shot-study/compare-codebooks.script.py                         # v3 vs. v2
+```
+
+v3 runs are written to `results/rag-few-shot-study-codebook-v3/`. The comparison scores every run that exists in
+both folders on the same policies: core mean with exact agreement and with Jaccard for multi-label fields, the
+paired change with a 95% interval, results per field, and Demand precision/recall and instrument types (Elina's
+focus). `disagreements.csv` lists every field where v2 and v3 differ, for expert review. The expert coding follows
+the original codebook, so where v3 changes a convention on purpose, a lower score can mean the gold standard
+follows the old rule.

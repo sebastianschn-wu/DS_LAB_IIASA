@@ -43,7 +43,10 @@ import study  # noqa: E402
 # Ollama's alias for qwen2.5:7b (same model ID), so comparable with the earlier runs.
 MODEL = "qwen2.5"
 NO_TOKEN_LIMIT = 10_000_000
-FIXED_OPTIONS = ["--input", "retrieved", "--split", "all", "--prompt", "v2", "--context", "rag", "--no-text", "skip"]
+FIXED_OPTIONS = ["--input", "retrieved", "--split", "all", "--context", "rag", "--no-text", "skip"]
+DEFAULT_PROMPT = "v2"
+# v3 = Elina's updated LLM codebook (Draft v0.3); its runs go to their own folder.
+OUTPUT_DIRS = {"v2": study.STUDY_RESULTS, "v3": study.RESULTS / "rag-few-shot-study-codebook-v3"}
 RAG_NOTE = (" (selected passages: the document's own summary section if it has one, its beginning, and the passages "
             "relevant to the coding questions; [...] marks gaps)")
 FULL_NOTE = " (complete document)"
@@ -86,7 +89,8 @@ def install(baseline, fl, use_rag: bool, context: int | None = None) -> None:
     baseline.code_one = code_one
 
 
-def code(run: str, policies: list[dict], examples: list[dict], output_dir: Path, options: list[str]) -> None:
+def code(run: str, policies: list[dict], examples: list[dict], output_dir: Path, options: list[str],
+         prompt: str = DEFAULT_PROMPT) -> None:
     name, use_examples, use_rag = study.RUNS[run]
     print(f"\n=== {name} ===")
     baseline = study.load_script(study.SCRIPTS / "baseline" / "baseline.script.py", "baseline_script")
@@ -107,7 +111,8 @@ def code(run: str, policies: list[dict], examples: list[dict], output_dir: Path,
         is_done(row) and row.get("input_type") != "no_text" and study.is_coded_as(run, row))
 
     output = baseline.main(
-        ["--model", MODEL, "--max-doc-tokens", str(full_rag.MAX_DOC_TOKENS), *options, *FIXED_OPTIONS, "--output", str(output_dir / f"{run}.csv")], fl=fl)
+        ["--model", MODEL, "--max-doc-tokens", str(full_rag.MAX_DOC_TOKENS), *options, *FIXED_OPTIONS,
+         "--prompt", prompt, "--output", str(output_dir / f"{run}.csv")], fl=fl)
 
     rows = study.read_csv(output)
     failed = [row["sheet_row"] for row in rows if row["model_error"]]
@@ -126,10 +131,14 @@ def main(argv: list[str] | None = None) -> None:
                                      allow_abbrev=False)
     parser.add_argument("--run", choices=[*study.RUNS, "all"], default="all")
     parser.add_argument("--list", action="store_true", help="Show the selected policies and examples, then stop")
-    parser.add_argument("--output-dir", type=Path, default=study.STUDY_RESULTS)
+    parser.add_argument("--prompt", choices=sorted(OUTPUT_DIRS), default=DEFAULT_PROMPT,
+                        help="v2 = original codebook + v2 clarifications (default); v3 = updated LLM codebook "
+                             "(Draft v0.3), written to results/rag-few-shot-study-codebook-v3/")
+    parser.add_argument("--output-dir", type=Path, help="Default: the folder of the prompt version")
     args, options = parser.parse_known_args(argv)
+    output_dir = args.output_dir or OUTPUT_DIRS[args.prompt]
     # The baseline rewrites the output with the selected rows only, so a subset would delete finished rows.
-    if any(option.startswith(("--row", "--ou")) for option in options):
+    if any(option.startswith(("--row", "--ou", "--pr")) for option in options):
         raise SystemExit("Use --output-dir instead of --output; --rows is not supported (test policies come first, "
                          "use --limit)")
 
@@ -143,7 +152,7 @@ def main(argv: list[str] | None = None) -> None:
             print(f"{policy['sheet_row']:>4} {policy['Jurisdiction']} | {policy['Document_full_title']}")
         return
     for run in study.RUNS if args.run == "all" else [args.run]:
-        code(run, policies, examples, args.output_dir, options)
+        code(run, policies, examples, output_dir, options, args.prompt)
 
 
 if __name__ == "__main__":

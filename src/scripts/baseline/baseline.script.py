@@ -63,7 +63,13 @@ for path in (HERE, PROMPT_DIR):
 
 import rag  # noqa: E402
 import retrieval  # noqa: E402
-from prompt_versions import PROMPT_V1, PROMPT_VERSIONS, instructions_for, user_prompt_header  # noqa: E402
+from prompt_versions import (  # noqa: E402
+    NEEDS_BARE_BASE,
+    PROMPT_V1,
+    PROMPT_VERSIONS,
+    instructions_for,
+    user_prompt_header,
+)
 
 # Same model as the first loop and the few-shot runs: the first loop's default
 # "qwen2.5" is Ollama's alias for qwen2.5:7b (same model ID 845dbda0ea48, 7.6B
@@ -363,6 +369,8 @@ def main(argv: list[str] | None = None, fl=None) -> Path:
     else:
         scope = "all policies"
 
+    if args.prompt in NEEDS_BARE_BASE:  # v3 brings its own codebook text
+        prose, definitions = [], {}
     instructions = instructions_for(args.prompt, fl.build_instructions(prose, definitions, allowed))
     fl.USER_PROMPT_HEADER = user_prompt_header(args.prompt, fl.USER_PROMPT_HEADER)
     schema = json_schema(fl, allowed) if args.schema else None
