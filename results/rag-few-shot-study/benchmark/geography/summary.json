@@ -1,0 +1,938 @@
+{
+  "run_label": "rag-few-shot-study, 6,000-token run",
+  "n_policies": 76,
+  "n_test": 31,
+  "n_train": 45,
+  "n_countries": 20,
+  "n_repeat_countries": 20,
+  "n_single_countries": 0,
+  "continent_n": {
+    "Africa": 3,
+    "Asia": 27,
+    "Europe": 21,
+    "North America": 13,
+    "Oceania": 2,
+    "South America": 10
+  },
+  "rules_same": true,
+  "answer": "Broad method does not cluster by continent: 11% of the correct/incorrect variation sits between continents, and 14% arises from a random reshuffle at least 5% of the time (permutation p 0.11). Specific method does cluster by continent (between-continent share 19%, permutation p 0.01). Countries with two or more policies differ more than chance on Broad method and Specific method. 0 of 20 countries contribute one policy, so those country rates are a single document.",
+  "fields": {
+    "Broad_method": {
+      "ss_total": 18.881578947368418,
+      "ss_continent": 2.1414487072381814,
+      "ss_country": 7.432987382987384,
+      "ss_within_country": 9.30714285714285,
+      "ss_repeat_country": 7.432987382987384,
+      "ss_single_policy": 0.0,
+      "eta_continent": 0.11341470505233575,
+      "eta_country_within": 0.3936634432801681,
+      "p_continent": 0.11188881111888811,
+      "null95_continent": 0.13744749198407724,
+      "p_country_within": 0.0010998900109989002,
+      "country_test_identified": true,
+      "n_repeat_policies": 76,
+      "n_repeat_countries": 20,
+      "eta_repeat_countries": 0.5070781483325039,
+      "p_repeat_countries": 0.0006999300069993001,
+      "null95_repeat": 0.3702604944416791,
+      "field": "Broad_method",
+      "n": 76,
+      "k_exact": 41,
+      "accuracy": 0.5394736842105263,
+      "jaccard": 0.5592105263157895,
+      "continents": [
+        {
+          "field": "Broad_method",
+          "continent": "Africa",
+          "n": 3,
+          "k_exact": 3,
+          "accuracy": 1.0,
+          "ci_low": 0.43849391955098227,
+          "ci_high": 1.0,
+          "jaccard": 1.0
+        },
+        {
+          "field": "Broad_method",
+          "continent": "Asia",
+          "n": 27,
+          "k_exact": 16,
+          "accuracy": 0.5925925925925926,
+          "ci_low": 0.4072638305536409,
+          "ci_high": 0.7548548662714265,
+          "jaccard": 0.5925925925925926
+        },
+        {
+          "field": "Broad_method",
+          "continent": "Europe",
+          "n": 21,
+          "k_exact": 8,
+          "accuracy": 0.38095238095238093,
+          "ci_low": 0.20750767797982506,
+          "ci_high": 0.5912170418449848,
+          "jaccard": 0.4523809523809524
+        },
+        {
+          "field": "Broad_method",
+          "continent": "North America",
+          "n": 13,
+          "k_exact": 9,
+          "accuracy": 0.6923076923076923,
+          "ci_low": 0.4236888781333764,
+          "ci_high": 0.8731950283838191,
+          "jaccard": 0.6923076923076923
+        },
+        {
+          "field": "Broad_method",
+          "continent": "Oceania",
+          "n": 2,
+          "k_exact": 0,
+          "accuracy": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.6576280471103807,
+          "jaccard": 0.0
+        },
+        {
+          "field": "Broad_method",
+          "continent": "South America",
+          "n": 10,
+          "k_exact": 5,
+          "accuracy": 0.5,
+          "ci_low": 0.23658959361548731,
+          "ci_high": 0.7634104063845126,
+          "jaccard": 0.5
+        }
+      ]
+    },
+    "Specific_method": {
+      "ss_total": 15.197368421052632,
+      "ss_continent": 2.9407546644388747,
+      "ss_country": 3.836375661375661,
+      "ss_within_country": 8.420238095238094,
+      "ss_repeat_country": 3.836375661375661,
+      "ss_single_policy": 0.0,
+      "eta_continent": 0.19350420302801252,
+      "eta_country_within": 0.2524368400558877,
+      "p_continent": 0.007899210078992101,
+      "null95_continent": 0.14019304857400092,
+      "p_country_within": 0.0731926807319268,
+      "country_test_identified": true,
+      "n_repeat_policies": 76,
+      "n_repeat_countries": 20,
+      "eta_repeat_countries": 0.44594104308390026,
+      "p_repeat_countries": 0.007599240075992401,
+      "null95_repeat": 0.37670129870129865,
+      "field": "Specific_method",
+      "n": 76,
+      "k_exact": 21,
+      "accuracy": 0.27631578947368424,
+      "jaccard": 0.48602756892230575,
+      "continents": [
+        {
+          "field": "Specific_method",
+          "continent": "Africa",
+          "n": 3,
+          "k_exact": 2,
+          "accuracy": 0.6666666666666666,
+          "ci_low": 0.2076549551264879,
+          "ci_high": 0.9385096847238394,
+          "jaccard": 0.8333333333333334
+        },
+        {
+          "field": "Specific_method",
+          "continent": "Asia",
+          "n": 27,
+          "k_exact": 11,
+          "accuracy": 0.4074074074074074,
+          "ci_low": 0.24514513372857344,
+          "ci_high": 0.5927361694463591,
+          "jaccard": 0.6401234567901234
+        },
+        {
+          "field": "Specific_method",
+          "continent": "Europe",
+          "n": 21,
+          "k_exact": 3,
+          "accuracy": 0.14285714285714285,
+          "ci_low": 0.04980921798213492,
+          "ci_high": 0.346364941492295,
+          "jaccard": 0.3055555555555555
+        },
+        {
+          "field": "Specific_method",
+          "continent": "North America",
+          "n": 13,
+          "k_exact": 0,
+          "accuracy": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.22810184305529166,
+          "jaccard": 0.3901098901098901
+        },
+        {
+          "field": "Specific_method",
+          "continent": "Oceania",
+          "n": 2,
+          "k_exact": 0,
+          "accuracy": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.6576280471103807,
+          "jaccard": 0.08333333333333333
+        },
+        {
+          "field": "Specific_method",
+          "continent": "South America",
+          "n": 10,
+          "k_exact": 5,
+          "accuracy": 0.5,
+          "ci_low": 0.23658959361548731,
+          "ci_high": 0.7634104063845126,
+          "jaccard": 0.55
+        }
+      ]
+    }
+  },
+  "repeat_countries": [
+    {
+      "Jurisdiction": "Argentina",
+      "n": 4,
+      "continent": "South America",
+      "broad": 0.75,
+      "broad_k": 3,
+      "spec": 1.0,
+      "spec_k": 4
+    },
+    {
+      "Jurisdiction": "Australia",
+      "n": 2,
+      "continent": "Oceania",
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "Brazil",
+      "n": 6,
+      "continent": "South America",
+      "broad": 0.3333333333333333,
+      "broad_k": 2,
+      "spec": 0.16666666666666666,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "Canada",
+      "n": 4,
+      "continent": "North America",
+      "broad": 0.25,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "China",
+      "n": 7,
+      "continent": "Asia",
+      "broad": 1.0,
+      "broad_k": 7,
+      "spec": 0.7142857142857143,
+      "spec_k": 5
+    },
+    {
+      "Jurisdiction": "European Union",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.5,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "France",
+      "n": 3,
+      "continent": "Europe",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "spec": 0.3333333333333333,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "Germany",
+      "n": 8,
+      "continent": "Europe",
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.125,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "India",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "spec": 0.3333333333333333,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "Indonesia",
+      "n": 5,
+      "continent": "Asia",
+      "broad": 0.6,
+      "broad_k": 3,
+      "spec": 0.6,
+      "spec_k": 3
+    },
+    {
+      "Jurisdiction": "Italy",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.5,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "Japan",
+      "n": 2,
+      "continent": "Asia",
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "Mexico",
+      "n": 2,
+      "continent": "North America",
+      "broad": 1.0,
+      "broad_k": 2,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "Republic of Korea",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "spec": 0.3333333333333333,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "Russia",
+      "n": 4,
+      "continent": "Europe",
+      "broad": 1.0,
+      "broad_k": 4,
+      "spec": 0.25,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "Saudi Arabia",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.3333333333333333,
+      "broad_k": 1,
+      "spec": 0.3333333333333333,
+      "spec_k": 1
+    },
+    {
+      "Jurisdiction": "South Africa",
+      "n": 3,
+      "continent": "Africa",
+      "broad": 1.0,
+      "broad_k": 3,
+      "spec": 0.6666666666666666,
+      "spec_k": 2
+    },
+    {
+      "Jurisdiction": "Turkey",
+      "n": 4,
+      "continent": "Asia",
+      "broad": 0.25,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "United Kingdom",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0
+    },
+    {
+      "Jurisdiction": "United States",
+      "n": 7,
+      "continent": "North America",
+      "broad": 0.8571428571428571,
+      "broad_k": 6,
+      "spec": 0.0,
+      "spec_k": 0
+    }
+  ],
+  "countries": [
+    {
+      "Jurisdiction": "South Africa",
+      "n": 3,
+      "continent": "Africa",
+      "broad": 1.0,
+      "broad_k": 3,
+      "broad_jaccard": 1.0,
+      "spec": 0.6666666666666666,
+      "spec_k": 2,
+      "spec_jaccard": 0.8333333333333334
+    },
+    {
+      "Jurisdiction": "China",
+      "n": 7,
+      "continent": "Asia",
+      "broad": 1.0,
+      "broad_k": 7,
+      "broad_jaccard": 1.0,
+      "spec": 0.7142857142857143,
+      "spec_k": 5,
+      "spec_jaccard": 0.8095238095238094
+    },
+    {
+      "Jurisdiction": "India",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "broad_jaccard": 0.6666666666666666,
+      "spec": 0.3333333333333333,
+      "spec_k": 1,
+      "spec_jaccard": 0.611111111111111
+    },
+    {
+      "Jurisdiction": "Indonesia",
+      "n": 5,
+      "continent": "Asia",
+      "broad": 0.6,
+      "broad_k": 3,
+      "broad_jaccard": 0.6,
+      "spec": 0.6,
+      "spec_k": 3,
+      "spec_jaccard": 0.7833333333333333
+    },
+    {
+      "Jurisdiction": "Japan",
+      "n": 2,
+      "continent": "Asia",
+      "broad": 0.0,
+      "broad_k": 0,
+      "broad_jaccard": 0.0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.5
+    },
+    {
+      "Jurisdiction": "Republic of Korea",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "broad_jaccard": 0.6666666666666666,
+      "spec": 0.3333333333333333,
+      "spec_k": 1,
+      "spec_jaccard": 0.5
+    },
+    {
+      "Jurisdiction": "Saudi Arabia",
+      "n": 3,
+      "continent": "Asia",
+      "broad": 0.3333333333333333,
+      "broad_k": 1,
+      "broad_jaccard": 0.3333333333333333,
+      "spec": 0.3333333333333333,
+      "spec_k": 1,
+      "spec_jaccard": 0.6388888888888888
+    },
+    {
+      "Jurisdiction": "Turkey",
+      "n": 4,
+      "continent": "Asia",
+      "broad": 0.25,
+      "broad_k": 1,
+      "broad_jaccard": 0.25,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.3625
+    },
+    {
+      "Jurisdiction": "European Union",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.5,
+      "broad_k": 1,
+      "broad_jaccard": 0.5,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.16666666666666666
+    },
+    {
+      "Jurisdiction": "France",
+      "n": 3,
+      "continent": "Europe",
+      "broad": 0.6666666666666666,
+      "broad_k": 2,
+      "broad_jaccard": 0.6666666666666666,
+      "spec": 0.3333333333333333,
+      "spec_k": 1,
+      "spec_jaccard": 0.4444444444444444
+    },
+    {
+      "Jurisdiction": "Germany",
+      "n": 8,
+      "continent": "Europe",
+      "broad": 0.0,
+      "broad_k": 0,
+      "broad_jaccard": 0.1875,
+      "spec": 0.125,
+      "spec_k": 1,
+      "spec_jaccard": 0.3020833333333333
+    },
+    {
+      "Jurisdiction": "Italy",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.5,
+      "broad_k": 1,
+      "broad_jaccard": 0.5,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.16666666666666666
+    },
+    {
+      "Jurisdiction": "Russia",
+      "n": 4,
+      "continent": "Europe",
+      "broad": 1.0,
+      "broad_k": 4,
+      "broad_jaccard": 1.0,
+      "spec": 0.25,
+      "spec_k": 1,
+      "spec_jaccard": 0.5
+    },
+    {
+      "Jurisdiction": "United Kingdom",
+      "n": 2,
+      "continent": "Europe",
+      "broad": 0.0,
+      "broad_k": 0,
+      "broad_jaccard": 0.0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.0
+    },
+    {
+      "Jurisdiction": "Canada",
+      "n": 4,
+      "continent": "North America",
+      "broad": 0.25,
+      "broad_k": 1,
+      "broad_jaccard": 0.25,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.29166666666666663
+    },
+    {
+      "Jurisdiction": "Mexico",
+      "n": 2,
+      "continent": "North America",
+      "broad": 1.0,
+      "broad_k": 2,
+      "broad_jaccard": 1.0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.5
+    },
+    {
+      "Jurisdiction": "United States",
+      "n": 7,
+      "continent": "North America",
+      "broad": 0.8571428571428571,
+      "broad_k": 6,
+      "broad_jaccard": 0.8571428571428571,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.4149659863945578
+    },
+    {
+      "Jurisdiction": "Australia",
+      "n": 2,
+      "continent": "Oceania",
+      "broad": 0.0,
+      "broad_k": 0,
+      "broad_jaccard": 0.0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "spec_jaccard": 0.08333333333333333
+    },
+    {
+      "Jurisdiction": "Argentina",
+      "n": 4,
+      "continent": "South America",
+      "broad": 0.75,
+      "broad_k": 3,
+      "broad_jaccard": 0.75,
+      "spec": 1.0,
+      "spec_k": 4,
+      "spec_jaccard": 1.0
+    },
+    {
+      "Jurisdiction": "Brazil",
+      "n": 6,
+      "continent": "South America",
+      "broad": 0.3333333333333333,
+      "broad_k": 2,
+      "broad_jaccard": 0.3333333333333333,
+      "spec": 0.16666666666666666,
+      "spec_k": 1,
+      "spec_jaccard": 0.25
+    }
+  ],
+  "by_run": {
+    "Broad_method": {
+      "Africa": {
+        "RAG + few-shot": 1.0,
+        "RAG only": 0.0,
+        "few-shot only": 1.0
+      },
+      "Asia": {
+        "RAG + few-shot": 0.5925925925925926,
+        "RAG only": 0.37037037037037035,
+        "few-shot only": 0.5555555555555556
+      },
+      "Europe": {
+        "RAG + few-shot": 0.38095238095238093,
+        "RAG only": 0.2857142857142857,
+        "few-shot only": 0.47619047619047616
+      },
+      "North America": {
+        "RAG + few-shot": 0.6923076923076923,
+        "RAG only": 0.46153846153846156,
+        "few-shot only": 0.6923076923076923
+      },
+      "Oceania": {
+        "RAG + few-shot": 0.0,
+        "RAG only": 0.5,
+        "few-shot only": 0.5
+      },
+      "South America": {
+        "RAG + few-shot": 0.5,
+        "RAG only": 0.3,
+        "few-shot only": 0.3
+      }
+    },
+    "Specific_method": {
+      "Africa": {
+        "RAG + few-shot": 0.6666666666666666,
+        "RAG only": 0.3333333333333333,
+        "few-shot only": 0.6666666666666666
+      },
+      "Asia": {
+        "RAG + few-shot": 0.4074074074074074,
+        "RAG only": 0.18518518518518517,
+        "few-shot only": 0.2222222222222222
+      },
+      "Europe": {
+        "RAG + few-shot": 0.14285714285714285,
+        "RAG only": 0.09523809523809523,
+        "few-shot only": 0.2857142857142857
+      },
+      "North America": {
+        "RAG + few-shot": 0.0,
+        "RAG only": 0.15384615384615385,
+        "few-shot only": 0.0
+      },
+      "Oceania": {
+        "RAG + few-shot": 0.0,
+        "RAG only": 0.0,
+        "few-shot only": 0.0
+      },
+      "South America": {
+        "RAG + few-shot": 0.5,
+        "RAG only": 0.2,
+        "few-shot only": 0.3
+      }
+    }
+  },
+  "core_by_continent": {
+    "Africa": {
+      "Broad_method": 1.0,
+      "Instrument_broad": 0.6666666666666666,
+      "Instrument_type": 0.6666666666666666,
+      "Policy_scope": 1.0,
+      "Specific_method": 0.6666666666666666,
+      "Value_chain_focus": 0.3333333333333333
+    },
+    "Asia": {
+      "Broad_method": 0.5925925925925926,
+      "Instrument_broad": 0.7407407407407407,
+      "Instrument_type": 0.5925925925925926,
+      "Policy_scope": 0.9259259259259259,
+      "Specific_method": 0.4074074074074074,
+      "Value_chain_focus": 0.8148148148148148
+    },
+    "Europe": {
+      "Broad_method": 0.38095238095238093,
+      "Instrument_broad": 0.7142857142857143,
+      "Instrument_type": 0.47619047619047616,
+      "Policy_scope": 0.8571428571428571,
+      "Specific_method": 0.14285714285714285,
+      "Value_chain_focus": 0.9047619047619048
+    },
+    "North America": {
+      "Broad_method": 0.6923076923076923,
+      "Instrument_broad": 0.6923076923076923,
+      "Instrument_type": 0.6923076923076923,
+      "Policy_scope": 0.9230769230769231,
+      "Specific_method": 0.0,
+      "Value_chain_focus": 0.9230769230769231
+    },
+    "Oceania": {
+      "Broad_method": 0.0,
+      "Instrument_broad": 0.5,
+      "Instrument_type": 0.0,
+      "Policy_scope": 1.0,
+      "Specific_method": 0.0,
+      "Value_chain_focus": 0.5
+    },
+    "South America": {
+      "Broad_method": 0.5,
+      "Instrument_broad": 0.5,
+      "Instrument_type": 0.6,
+      "Policy_scope": 0.7,
+      "Specific_method": 0.5,
+      "Value_chain_focus": 0.6
+    }
+  },
+  "by_label_count": [
+    {
+      "field": "Broad_method",
+      "n_gold": 1,
+      "n": 72,
+      "k_exact": 41,
+      "accuracy": 0.5694444444444444
+    },
+    {
+      "field": "Broad_method",
+      "n_gold": 2,
+      "n": 4,
+      "k_exact": 0,
+      "accuracy": 0.0
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 1,
+      "n": 41,
+      "k_exact": 18,
+      "accuracy": 0.43902439024390244
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 2,
+      "n": 16,
+      "k_exact": 3,
+      "accuracy": 0.1875
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 3,
+      "n": 9,
+      "k_exact": 0,
+      "accuracy": 0.0
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 4,
+      "n": 8,
+      "k_exact": 0,
+      "accuracy": 0.0
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 6,
+      "n": 1,
+      "k_exact": 0,
+      "accuracy": 0.0
+    },
+    {
+      "field": "Specific_method",
+      "n_gold": 9,
+      "n": 1,
+      "k_exact": 0,
+      "accuracy": 0.0
+    }
+  ],
+  "label_depth": {
+    "Africa": {
+      "Broad_method": 1.0,
+      "Specific_method": 1.3333333333333333
+    },
+    "Asia": {
+      "Broad_method": 1.0,
+      "Specific_method": 1.962962962962963
+    },
+    "Europe": {
+      "Broad_method": 1.1904761904761905,
+      "Specific_method": 1.380952380952381
+    },
+    "North America": {
+      "Broad_method": 1.0,
+      "Specific_method": 3.230769230769231
+    },
+    "Oceania": {
+      "Broad_method": 1.0,
+      "Specific_method": 2.5
+    },
+    "South America": {
+      "Broad_method": 1.0,
+      "Specific_method": 1.4
+    }
+  },
+  "single_label": {
+    "Broad_method": {
+      "n": 72,
+      "accuracy": 0.5694444444444444,
+      "by_continent": {
+        "Africa": {
+          "n": 3,
+          "accuracy": 1.0
+        },
+        "Asia": {
+          "n": 27,
+          "accuracy": 0.5925925925925926
+        },
+        "Europe": {
+          "n": 17,
+          "accuracy": 0.47058823529411764
+        },
+        "North America": {
+          "n": 13,
+          "accuracy": 0.6923076923076923
+        },
+        "Oceania": {
+          "n": 2,
+          "accuracy": 0.0
+        },
+        "South America": {
+          "n": 10,
+          "accuracy": 0.5
+        }
+      }
+    },
+    "Specific_method": {
+      "n": 41,
+      "accuracy": 0.43902439024390244,
+      "by_continent": {
+        "Africa": {
+          "n": 2,
+          "accuracy": 1.0
+        },
+        "Asia": {
+          "n": 11,
+          "accuracy": 0.7272727272727273
+        },
+        "Europe": {
+          "n": 16,
+          "accuracy": 0.1875
+        },
+        "North America": {
+          "n": 4,
+          "accuracy": 0.0
+        },
+        "Oceania": {
+          "n": 1,
+          "accuracy": 0.0
+        },
+        "South America": {
+          "n": 7,
+          "accuracy": 0.7142857142857143
+        }
+      }
+    }
+  },
+  "shared_documents": {
+    "DOC-02": [
+      "European Union row 61",
+      "France row 133",
+      "Italy row 167",
+      "Germany row 292"
+    ],
+    "DOC-03": [
+      "Canada row 115",
+      "Canada row 116"
+    ],
+    "DOC-04": [
+      "European Union row 60",
+      "France row 131",
+      "Italy row 165",
+      "Germany row 290"
+    ]
+  },
+  "test_only": {
+    "Broad_method": {
+      "n": 31,
+      "accuracy": 0.5483870967741935,
+      "eta_continent": 0.12841045509112736,
+      "p_continent": 0.6258374162583742,
+      "p_country_within": 0.06419358064193581,
+      "p_repeat_countries": 0.0922907709229077
+    },
+    "Specific_method": {
+      "n": 31,
+      "accuracy": 0.25806451612903225,
+      "eta_continent": 0.25825804630152455,
+      "p_continent": 0.15598440155984403,
+      "p_country_within": 0.6555344465553444,
+      "p_repeat_countries": 0.40155984401559847
+    }
+  },
+  "documents": {
+    "n_documents": 69,
+    "fields": {
+      "Broad_method": {
+        "eta_continent": 0.12939160855917378,
+        "p_continent": 0.10478952104789521,
+        "null95_continent": 0.15090192413677408,
+        "n": 69
+      },
+      "Specific_method": {
+        "eta_continent": 0.17274029982363315,
+        "p_continent": 0.029597040295970403,
+        "null95_continent": 0.15524691358024686,
+        "n": 69
+      }
+    }
+  },
+  "gold_broad": [
+    {
+      "label": "Conventional CDR",
+      "n": 34,
+      "k": 34,
+      "accuracy": 1.0
+    },
+    {
+      "label": "Multiple",
+      "n": 34,
+      "k": 7,
+      "accuracy": 0.20588235294117646
+    },
+    {
+      "label": "Novel CDR",
+      "n": 4,
+      "k": 0,
+      "accuracy": 0.0
+    },
+    {
+      "label": "Novel CDR; Enabling infrastructure",
+      "n": 4,
+      "k": 0,
+      "accuracy": 0.0
+    }
+  ]
+}

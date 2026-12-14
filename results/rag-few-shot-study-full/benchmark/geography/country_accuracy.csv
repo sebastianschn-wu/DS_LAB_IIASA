@@ -1,0 +1,35 @@
+field,continent,Jurisdiction,n,k_exact,accuracy,ci_low,ci_high,jaccard
+Broad_method,Africa,South Africa,1,1,1.0,0.20654329147389294,1.0,1.0
+Specific_method,Africa,South Africa,1,1,1.0,0.20654329147389294,1.0,1.0
+Broad_method,Asia,China,2,2,1.0,0.34237195288961925,1.0,1.0
+Specific_method,Asia,China,2,1,0.5,0.09452865480086614,0.9054713451991339,0.8333333333333333
+Broad_method,Asia,India,1,1,1.0,0.20654329147389294,1.0,1.0
+Specific_method,Asia,India,1,1,1.0,0.20654329147389294,1.0,1.0
+Broad_method,Asia,Indonesia,1,1,1.0,0.20654329147389294,1.0,1.0
+Specific_method,Asia,Indonesia,1,1,1.0,0.20654329147389294,1.0,1.0
+Broad_method,Asia,Japan,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Asia,Japan,1,0,0.0,0.0,0.7934567085261071,0.3333333333333333
+Broad_method,Asia,Republic of Korea,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Asia,Republic of Korea,1,0,0.0,0.0,0.7934567085261071,0.0
+Broad_method,Asia,Saudi Arabia,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Asia,Saudi Arabia,1,0,0.0,0.0,0.7934567085261071,0.25
+Broad_method,Europe,European Union,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Europe,European Union,1,0,0.0,0.0,0.7934567085261071,0.0
+Broad_method,Europe,France,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Europe,France,1,0,0.0,0.0,0.7934567085261071,0.0
+Broad_method,Europe,Germany,2,0,0.0,0.0,0.6576280471103807,0.25
+Specific_method,Europe,Germany,2,0,0.0,0.0,0.6576280471103807,0.16666666666666666
+Broad_method,Europe,Italy,1,0,0.0,0.0,0.7934567085261071,0.0
+Specific_method,Europe,Italy,1,0,0.0,0.0,0.7934567085261071,0.0
+Broad_method,Europe,Russia,1,1,1.0,0.20654329147389294,1.0,1.0
+Specific_method,Europe,Russia,1,0,0.0,0.0,0.7934567085261071,0.5
+Broad_method,North America,Canada,3,0,0.0,0.0,0.5615060804490177,0.0
+Specific_method,North America,Canada,3,0,0.0,0.0,0.5615060804490177,0.2222222222222222
+Broad_method,North America,Mexico,1,1,1.0,0.20654329147389294,1.0,1.0
+Specific_method,North America,Mexico,1,1,1.0,0.20654329147389294,1.0,1.0
+Broad_method,North America,United States,2,2,1.0,0.34237195288961925,1.0,1.0
+Specific_method,North America,United States,2,0,0.0,0.0,0.6576280471103807,0.375
+Broad_method,South America,Argentina,2,1,0.5,0.09452865480086614,0.9054713451991339,0.5
+Specific_method,South America,Argentina,2,1,0.5,0.09452865480086614,0.9054713451991339,0.5
+Broad_method,South America,Brazil,2,1,0.5,0.09452865480086614,0.9054713451991339,0.5
+Specific_method,South America,Brazil,2,0,0.0,0.0,0.6576280471103807,0.0

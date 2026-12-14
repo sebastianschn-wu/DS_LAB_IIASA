@@ -1,0 +1,434 @@
+{
+  "run_label": "rag-few-shot-study, 6,000-token run",
+  "n_policies": 76,
+  "n_test": 31,
+  "n_train": 45,
+  "answer": "Broad method does not differ by the five policy groups beyond chance (between-group share 10%, permutation p 0.08). Specific method differs by policy group (between-group share 15%, permutation p 0.02). Categories inside a group differ beyond chance on both fields.",
+  "fields": {
+    "Broad_method": {
+      "ss_total": 18.881578947368418,
+      "ss_continent": 1.9482456140350877,
+      "ss_country": 5.238888888888889,
+      "ss_within_country": 11.694444444444441,
+      "ss_repeat_country": 3.6616666666666666,
+      "ss_single_policy": 1.5772222222222223,
+      "eta_continent": 0.1031823461091754,
+      "eta_country_within": 0.2774603174603175,
+      "p_continent": 0.07949205079492051,
+      "null95_continent": 0.11377468060394892,
+      "p_country_within": 0.014698530146985302,
+      "country_test_identified": true,
+      "n_repeat_policies": 66,
+      "n_repeat_countries": 10,
+      "eta_repeat_countries": 0.280677228953091,
+      "p_repeat_countries": 0.0096990300969903,
+      "null95_repeat": 0.22941907424666041,
+      "field": "Broad_method",
+      "n": 76,
+      "k_exact": 41,
+      "accuracy": 0.5394736842105263,
+      "jaccard": 0.5592105263157895,
+      "groups": [
+        {
+          "field": "Broad_method",
+          "group": "A",
+          "n": 60,
+          "k_exact": 33,
+          "accuracy": 0.55,
+          "ci_low": 0.42491714548981496,
+          "ci_high": 0.6690654614623918,
+          "jaccard": 0.5583333333333333
+        },
+        {
+          "field": "Broad_method",
+          "group": "B",
+          "n": 6,
+          "k_exact": 4,
+          "accuracy": 0.6666666666666666,
+          "ci_low": 0.29998832134152864,
+          "ci_high": 0.9032306674407831,
+          "jaccard": 0.75
+        },
+        {
+          "field": "Broad_method",
+          "group": "C",
+          "n": 3,
+          "k_exact": 0,
+          "accuracy": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.5615060804490177,
+          "jaccard": 0.0
+        },
+        {
+          "field": "Broad_method",
+          "group": "D",
+          "n": 4,
+          "k_exact": 1,
+          "accuracy": 0.25,
+          "ci_low": 0.045586062644636216,
+          "ci_high": 0.6993639475573634,
+          "jaccard": 0.375
+        },
+        {
+          "field": "Broad_method",
+          "group": "E",
+          "n": 3,
+          "k_exact": 3,
+          "accuracy": 1.0,
+          "ci_low": 0.43849391955098227,
+          "ci_high": 1.0,
+          "jaccard": 1.0
+        }
+      ]
+    },
+    "Specific_method": {
+      "ss_total": 15.197368421052632,
+      "ss_continent": 2.2140350877192985,
+      "ss_country": 5.288888888888889,
+      "ss_within_country": 7.6944444444444455,
+      "ss_repeat_country": 3.9299999999999997,
+      "ss_single_policy": 1.358888888888889,
+      "eta_continent": 0.1456854256854257,
+      "eta_country_within": 0.348013468013468,
+      "p_continent": 0.022497750224977502,
+      "null95_continent": 0.12155844155844157,
+      "p_country_within": 0.004899510048995101,
+      "country_test_identified": true,
+      "n_repeat_policies": 66,
+      "n_repeat_countries": 10,
+      "eta_repeat_countries": 0.3903561424569828,
+      "p_repeat_countries": 0.0010998900109989002,
+      "null95_repeat": 0.24949979991996799,
+      "field": "Specific_method",
+      "n": 76,
+      "k_exact": 21,
+      "accuracy": 0.27631578947368424,
+      "jaccard": 0.48602756892230575,
+      "groups": [
+        {
+          "field": "Specific_method",
+          "group": "A",
+          "n": 60,
+          "k_exact": 14,
+          "accuracy": 0.23333333333333334,
+          "ci_low": 0.1443943161843107,
+          "ci_high": 0.3543651134039202,
+          "jaccard": 0.4725793650793651
+        },
+        {
+          "field": "Specific_method",
+          "group": "B",
+          "n": 6,
+          "k_exact": 3,
+          "accuracy": 0.5,
+          "ci_low": 0.18761280689940868,
+          "ci_high": 0.8123871931005913,
+          "jaccard": 0.6388888888888888
+        },
+        {
+          "field": "Specific_method",
+          "group": "C",
+          "n": 3,
+          "k_exact": 0,
+          "accuracy": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.5615060804490177,
+          "jaccard": 0.0
+        },
+        {
+          "field": "Specific_method",
+          "group": "D",
+          "n": 4,
+          "k_exact": 1,
+          "accuracy": 0.25,
+          "ci_low": 0.045586062644636216,
+          "ci_high": 0.6993639475573634,
+          "jaccard": 0.4375
+        },
+        {
+          "field": "Specific_method",
+          "group": "E",
+          "n": 3,
+          "k_exact": 3,
+          "accuracy": 1.0,
+          "ci_low": 0.43849391955098227,
+          "ci_high": 1.0,
+          "jaccard": 1.0
+        }
+      ]
+    }
+  },
+  "categories": [
+    {
+      "group": "A",
+      "category_number": 1,
+      "category_name": "NDCs",
+      "n": 36,
+      "broad": 0.4722222222222222,
+      "broad_k": 17,
+      "spec": 0.19444444444444445,
+      "spec_k": 7,
+      "conventional": 13,
+      "multiple": 23
+    },
+    {
+      "group": "A",
+      "category_number": 3,
+      "category_name": "Economy-wide strategies",
+      "n": 9,
+      "broad": 0.4444444444444444,
+      "broad_k": 4,
+      "spec": 0.1111111111111111,
+      "spec_k": 1,
+      "conventional": 2,
+      "multiple": 7
+    },
+    {
+      "group": "A",
+      "category_number": 4,
+      "category_name": "Dedicated CDR strategies",
+      "n": 2,
+      "broad": 0.5,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 2
+    },
+    {
+      "group": "A",
+      "category_number": 5,
+      "category_name": "Industry and CCUS strategies",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "A",
+      "category_number": 6,
+      "category_name": "Land strategies",
+      "n": 4,
+      "broad": 1.0,
+      "broad_k": 4,
+      "spec": 1.0,
+      "spec_k": 4,
+      "conventional": 4,
+      "multiple": 0
+    },
+    {
+      "group": "A",
+      "category_number": 7,
+      "category_name": "REDD+ and forest conservation plans",
+      "n": 3,
+      "broad": 1.0,
+      "broad_k": 3,
+      "spec": 0.6666666666666666,
+      "spec_k": 2,
+      "conventional": 3,
+      "multiple": 0
+    },
+    {
+      "group": "A",
+      "category_number": 8,
+      "category_name": "Adaptation, biodiversity, desertification plans",
+      "n": 4,
+      "broad": 1.0,
+      "broad_k": 4,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 4,
+      "multiple": 0
+    },
+    {
+      "group": "A",
+      "category_number": 9,
+      "category_name": "Biomass and mineral input strategies",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "B",
+      "category_number": 11,
+      "category_name": "Planting and restoration funding",
+      "n": 2,
+      "broad": 1.0,
+      "broad_k": 2,
+      "spec": 0.5,
+      "spec_k": 1,
+      "conventional": 2,
+      "multiple": 0
+    },
+    {
+      "group": "B",
+      "category_number": 12,
+      "category_name": "Farmer support and ecosystem payments",
+      "n": 1,
+      "broad": 1.0,
+      "broad_k": 1,
+      "spec": 1.0,
+      "spec_k": 1,
+      "conventional": 1,
+      "multiple": 0
+    },
+    {
+      "group": "B",
+      "category_number": 16,
+      "category_name": "Research, development, demonstration",
+      "n": 1,
+      "broad": 1.0,
+      "broad_k": 1,
+      "spec": 1.0,
+      "spec_k": 1,
+      "conventional": 1,
+      "multiple": 0
+    },
+    {
+      "group": "B",
+      "category_number": 19,
+      "category_name": "Public purchasing and CfDs",
+      "n": 2,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "C",
+      "category_number": 20,
+      "category_name": "Crediting and certification",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 1
+    },
+    {
+      "group": "C",
+      "category_number": 21,
+      "category_name": "Compliance markets and carbon taxes",
+      "n": 2,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 1
+    },
+    {
+      "group": "D",
+      "category_number": 23,
+      "category_name": "CO2 capture, transport and storage rules",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 1.0,
+      "spec_k": 1,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "D",
+      "category_number": 25,
+      "category_name": "Forest, soil, peat and nature protection",
+      "n": 1,
+      "broad": 1.0,
+      "broad_k": 1,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 1,
+      "multiple": 0
+    },
+    {
+      "group": "D",
+      "category_number": 27,
+      "category_name": "Rules for CDR at sea",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "D",
+      "category_number": 28,
+      "category_name": "Soil input rules",
+      "n": 1,
+      "broad": 0.0,
+      "broad_k": 0,
+      "spec": 0.0,
+      "spec_k": 0,
+      "conventional": 0,
+      "multiple": 0
+    },
+    {
+      "group": "E",
+      "category_number": 29,
+      "category_name": "MRV and accounting rules",
+      "n": 2,
+      "broad": 1.0,
+      "broad_k": 2,
+      "spec": 1.0,
+      "spec_k": 2,
+      "conventional": 2,
+      "multiple": 0
+    },
+    {
+      "group": "E",
+      "category_number": 30,
+      "category_name": "Technical assistance and catalogues",
+      "n": 1,
+      "broad": 1.0,
+      "broad_k": 1,
+      "spec": 1.0,
+      "spec_k": 1,
+      "conventional": 1,
+      "multiple": 0
+    }
+  ],
+  "documents": {
+    "n_documents": 69,
+    "fields": {
+      "Broad_method": {
+        "eta_continent": 0.11878613775171813,
+        "p_continent": 0.06929307069293071,
+        "null95_continent": 0.12644856181412023,
+        "n": 69
+      },
+      "Specific_method": {
+        "eta_continent": 0.14079346361185985,
+        "p_continent": 0.04129587041295871,
+        "null95_continent": 0.13283425988319694,
+        "n": 69
+      }
+    }
+  },
+  "test_only": {
+    "Broad_method": {
+      "n": 31,
+      "accuracy": 0.5483870967741935,
+      "eta_continent": 0.15336134453781514,
+      "p_continent": 0.36206379362063795
+    },
+    "Specific_method": {
+      "n": 31,
+      "accuracy": 0.25806451612903225,
+      "eta_continent": 0.24184782608695649,
+      "p_continent": 0.10158984101589841
+    }
+  }
+}
