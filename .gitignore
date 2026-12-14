@@ -15,3 +15,4 @@ results/baseline/evaluation/*.csv
 results/prompt-optimization/comparison/*.csv
 results/prompt-optimization/error_rows.csv
 results/prompt-optimization/error_review.xlsx
+results/rag-few-shot-study-codebook-v3/comparison/*.csv
